@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24808940"
     description: "DOI do snapshot dos dados / data snapshot DOI"
+  - type: doi
+    value: "10.5281/zenodo.24810890"
+    description: "DOI do relatório técnico / technical report DOI"
   - type: url
     value: "https://github.com/syneri-health/glosa-aberta"
 date-released: "2026-12-04"
@@ -39,6 +42,22 @@ abstract: >-
   2025, files republished on 09/11/2026. Includes code, derived tables, figures,
   the full report, a separate recalculation of the headline numbers and an
   adversarial reading.
+preferred-citation:
+  type: report
+  title: "O que 8 milhões de internações dizem sobre glosa: estudo descritivo e reprodutível com os dados abertos do TISS hospitalar (ANS, 2025)"
+  authors:
+    - family-names: "César"
+      given-names: "Leandro"
+      affiliation: "Syneri"
+  institution:
+    name: "Syneri"
+    city: "São Paulo"
+    country: "BR"
+  doi: "10.5281/zenodo.24810890"
+  version: "1.0"
+  date-published: "2026-12-04"
+  url: "https://github.com/syneri-health/glosa-aberta/blob/main/paper/glosa-aberta_relatorio-tecnico_v1.0.pdf"
+  notes: "Relatório técnico, não revisado por pares. / Technical report, not peer reviewed."
 references:
   - type: data
     title: "glosa-aberta · snapshot dos dados do TISS hospitalar 2025 (ANS, republicação de 09/11/2026)"

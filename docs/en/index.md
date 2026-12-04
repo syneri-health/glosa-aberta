@@ -2,7 +2,7 @@
 
 *Updated on 04/12/2026.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710) [![Technical report](https://img.shields.io/badge/technical%20report-10.5281%2Fzenodo.24810890-011E48)](https://github.com/syneri-health/glosa-aberta/blob/main/paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)
 
 An open, reproducible study of claim denials (*glosa*) in 8 million hospital stays from the open TISS data of ANS (Brazil), with events from 2025. Code, derived data and checkable numbers in the [repository](https://github.com/syneri-health/glosa-aberta); data snapshot in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0). The Portuguese version prevails if the two differ.
 
