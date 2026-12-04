@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710) [![Technical report](https://img.shields.io/badge/technical%20report-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 
-An open, reproducible study of claim denials (*glosa*) in 8 million hospital stays from the open TISS data of ANS (Brazil), with events from 2025. Code, derived data and checkable numbers in the [repository](https://github.com/syneri-health/glosa-aberta); data snapshot in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0). The Portuguese version prevails if the two differ.
+An open, reproducible study of claim denials (*glosa*) in 8 million hospital stays from the open TISS data of ANS (Brazil), with events from 2025. Code, derived data and checkable numbers in the [repository](https://github.com/syneri-health/glosa-aberta); data snapshot in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0). The Portuguese version prevails if the two differ. Read the article that accompanies the study: [Artigo no LinkedIn](https://www.linkedin.com/pulse/o-que-8-milh%C3%B5es-de-interna%C3%A7%C3%B5es-dizem-sobre-glosa-e-n%C3%A3o-leandro-c%C3%A9sar-qjhnf) (in Portuguese).
 
 ![Bar chart (in Portuguese): the denial rate by value is 77.1% in the raw data, 12.4% without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount, 6.9% also without stays of R$ 1 million or more, and 6.6% to 7.2% with cuts between R$ 250 thousand and R$ 5 million](../assets/figures/destaque_taxa-depende-do-tratamento.png)
 

@@ -11,7 +11,7 @@
 [![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/syneri-health/glosa-aberta/blob/main/notebooks/consulta-rapida.ipynb)
 
-[English version](README.en.md) · [Site de documentação](https://syneri-health.github.io/glosa-aberta/) · Leia o artigo que acompanha o estudo: LINK_DO_ARTIGO
+[English version](README.en.md) · [Site de documentação](https://syneri-health.github.io/glosa-aberta/) · Leia o artigo que acompanha o estudo: [Artigo no LinkedIn](https://www.linkedin.com/pulse/o-que-8-milh%C3%B5es-de-interna%C3%A7%C3%B5es-dizem-sobre-glosa-e-n%C3%A3o-leandro-c%C3%A9sar-qjhnf)
 
 ![Gráfico de barras: a taxa de glosa em valor é 77,1% no dado bruto, 12,4% sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago, 6,9% sem também as internações de R$ 1 milhão ou mais, e de 6,6% a 7,2% com cortes entre R$ 250 mil e R$ 5 milhões](results/figures/destaque_taxa-depende-do-tratamento.png)
 

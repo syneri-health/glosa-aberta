@@ -11,7 +11,7 @@
 [![Technical report](https://img.shields.io/badge/technical%20report-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/syneri-health/glosa-aberta/blob/main/notebooks/consulta-rapida.ipynb)
 
-[Versão em português](README.md) (the Portuguese version prevails if the two differ) · [Documentation site](https://syneri-health.github.io/glosa-aberta/en/) · Read the article that accompanies the study: LINK_DO_ARTIGO
+[Versão em português](README.md) (the Portuguese version prevails if the two differ) · [Documentation site](https://syneri-health.github.io/glosa-aberta/en/) · Read the article that accompanies the study: [Artigo no LinkedIn](https://www.linkedin.com/pulse/o-que-8-milh%C3%B5es-de-interna%C3%A7%C3%B5es-dizem-sobre-glosa-e-n%C3%A3o-leandro-c%C3%A9sar-qjhnf) (in Portuguese)
 
 ![Bar chart (in Portuguese): the denial rate by value is 77.1% in the raw data, 12.4% without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount, 6.9% also without stays of R$ 1 million or more, and 6.6% to 7.2% with cuts between R$ 250 thousand and R$ 5 million](results/figures/destaque_taxa-depende-do-tratamento.png)
 

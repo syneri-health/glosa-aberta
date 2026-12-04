@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710) [![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 
-Estudo aberto e reprodutível sobre glosa em 8 milhões de internações do TISS aberto da ANS, com eventos de 2025. Código, dados derivados e números conferíveis no [repositório](https://github.com/syneri-health/glosa-aberta); snapshot dos dados no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+Estudo aberto e reprodutível sobre glosa em 8 milhões de internações do TISS aberto da ANS, com eventos de 2025. Código, dados derivados e números conferíveis no [repositório](https://github.com/syneri-health/glosa-aberta); snapshot dos dados no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0). Leia o artigo que acompanha o estudo: [Artigo no LinkedIn](https://www.linkedin.com/pulse/o-que-8-milh%C3%B5es-de-interna%C3%A7%C3%B5es-dizem-sobre-glosa-e-n%C3%A3o-leandro-c%C3%A9sar-qjhnf).
 
 ![Gráfico de barras: a taxa de glosa em valor é 77,1% no dado bruto, 12,4% sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago, 6,9% sem também as internações de R$ 1 milhão ou mais, e de 6,6% a 7,2% com cortes entre R$ 250 mil e R$ 5 milhões](assets/figures/destaque_taxa-depende-do-tratamento.png)
 
