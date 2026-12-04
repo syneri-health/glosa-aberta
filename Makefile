@@ -8,7 +8,7 @@ ANALYSES := 01_qualidade_escala 10_A_reconciliacao 11_B_glosa_eventos 12_D_sensi
             14_G_item5_cnes 15_H_clinicas 16_D_limiares 20_C_abc 21_C_rotulos
 
 .PHONY: setup download download-release download-zenodo verify-hashes verify-release convert profile analyze figures \
-        check-numbers recalculate test lint all reproduce clean-tmp
+        check-numbers recalculate paper test lint all reproduce clean-tmp
 
 setup:                ## cria .venv com as versões fixadas
 	python3 -m venv .venv
@@ -49,6 +49,9 @@ check-numbers:        ## confere os números principais (tabelas, recálculo à 
 
 recalculate:          ## só o recálculo à parte, em review/recalculated_numbers.csv
 	$(PY) review/recalculate.py
+
+paper:                ## gera o PDF do relatório técnico (precisa do Quarto 1.11)
+	quarto typst compile --root . --font-path paper/fonts paper/relatorio-tecnico.typ paper/glosa-aberta_relatorio-tecnico_v1.0.pdf
 
 test:                 ## testes rápidos com dados sintéticos
 	$(PY) -m pytest -q
