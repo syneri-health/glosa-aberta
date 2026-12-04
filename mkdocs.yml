@@ -1,0 +1,117 @@
+site_name: glosa-aberta
+site_description: Estudo aberto e reprodutível sobre glosa no TISS hospitalar aberto da ANS, eventos de 2025
+site_author: Leandro César
+site_url: https://syneri-health.github.io/glosa-aberta/
+repo_url: https://github.com/syneri-health/glosa-aberta
+repo_name: syneri-health/glosa-aberta
+edit_uri: blob/main/docs/
+copyright: "Código MIT · tabelas e figuras CC BY 4.0, com atribuição à ANS · Syneri"
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: pt-BR
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro / dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro / light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - assets/css/syneri.css
+
+extra:
+  alternate:
+    - name: Português
+      link: /glosa-aberta/
+      lang: pt
+    - name: English
+      link: /glosa-aberta/en/
+      lang: en
+
+plugins:
+  - search:
+      lang: [pt, en]
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+not_in_nav: |
+  /resumo.md
+  /summary.md
+  /legendas-figuras.md
+  /figure-captions.md
+  /definicoes.md
+  /definitions.md
+  /fundamento.md
+  /legal-basis.md
+
+nav:
+  - Português:
+      - Início: index.md
+      - Relatório completo: relatorio.md
+      - Método: metodo.md
+      - Limites: limites.md
+      - Revisão: revisao.md
+      - Leitura adversarial: leitura-adversarial.md
+      - Resultados: resultados.md
+      - Dicionário de dados: dicionario.md
+      - Como reproduzir e citar: reproduzir.md
+      - Mais:
+          - Resumo em dez linhas: resumo.md
+          - Definições e emendas: definicoes.md
+          - Fundamento da omissão: fundamento.md
+          - Legendas das figuras: legendas-figuras.md
+  - English:
+      - Home: en/index.md
+      - Full report: report.md
+      - Methodology: methodology.md
+      - Limitations: limitations.md
+      - Review: review.md
+      - Adversarial reading: adversarial-reading.md
+      - Results: results.md
+      - Data dictionary: data-dictionary.md
+      - Reproduce and cite: reproduce.md
+      - More:
+          - Ten-line summary: summary.md
+          - Definitions and amendments: definitions.md
+          - Legal basis: legal-basis.md
+          - Figure captions: figure-captions.md
+
+validation:
+  omitted_files: warn
+  absolute_links: info
+  unrecognized_links: warn
+  anchors: warn
