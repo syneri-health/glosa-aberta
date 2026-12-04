@@ -17,3 +17,8 @@ quarto typst compile --root . --font-path paper/fonts paper/relatorio-tecnico.ty
 Fontes: Montserrat nos títulos (em `fonts/`, licença SIL Open Font License, `fonts/OFL-Montserrat.txt`) e Libertinus Serif no corpo (embutida no Typst). Referências no padrão Vancouver, numeradas pela ordem de citação.
 
 Licença do relatório: CC BY 4.0.
+
+## Descrição no Zenodo
+
+`zenodo-descricao.html` é o texto-fonte da descrição do registro do relatório no Zenodo (resumo, abstract e conflito de interesses, em HTML). Valores em reais aparecem como `R\$`, e não `R$`: o Zenodo renderiza o texto entre cifrões como fórmula MathJax. A mesma regra vale para o `.zenodo.json` e para qualquer descrição enviada ao Zenodo.
+
