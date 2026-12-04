@@ -1,6 +1,6 @@
 # Relatório técnico
 
-`glosa-aberta_relatorio-tecnico_v1.0.pdf`: relatório técnico com estrutura de artigo científico (12 páginas, A4), versão 1.0, de 04/12/2026. Não passou por revisão por pares. DOI reservado no Zenodo: [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890), que resolve depois da publicação do registro.
+`glosa-aberta_relatorio-tecnico_v1.0.pdf`: relatório técnico com estrutura de artigo científico (12 páginas, A4), versão 1.0, de 04/12/2026. Não passou por revisão por pares. DOI no Zenodo: [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890).
 
 O texto reorganiza `docs/relatorio.md` e os demais documentos, sem números novos. Todo número bate com `expected/numbers.json` e com as tabelas de `results/tables/`.
 

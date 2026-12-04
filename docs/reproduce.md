@@ -49,9 +49,9 @@ Without installing anything: the notebook [`notebooks/consulta-rapida.ipynb`](ht
 
 Use [`CITATION.cff`](https://github.com/syneri-health/glosa-aberta/blob/main/CITATION.cff) (GitHub shows a "Cite this repository" button). Code and data have their own Zenodo DOIs:
 
-- **Technical report** (article-style PDF in [`paper/`](https://github.com/syneri-health/glosa-aberta/blob/main/paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)): reserved DOI [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890), which resolves once the record is published. It is the preferred way to cite the study.
+- **Technical report** (article-style PDF in [`paper/`](https://github.com/syneri-health/glosa-aberta/blob/main/paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)): DOI [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890). It is the preferred way to cite the study.
 - **Code** (all versions): [10.5281/zenodo.24808710](https://doi.org/10.5281/zenodo.24808710). Each version also has its own DOI; v1.0.2 is [10.5281/zenodo.24809768](https://doi.org/10.5281/zenodo.24809768).
-- **Data** (parquet snapshot, v1.0.0): reserved DOI [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940), which resolves once the record is published. Until then, the snapshot is in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+- **Data** (parquet snapshot, v1.0.0): DOI [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940). The same snapshot is also in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
 
 As text:
 

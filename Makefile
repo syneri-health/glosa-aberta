@@ -21,7 +21,7 @@ download-release:     ## baixa o snapshot dos parquets (reprodução exata) e o 
 	$(PY) scripts/download.py --source release
 	$(PY) scripts/download.py --source ans --only ans_pda057
 
-download-zenodo:      ## o mesmo snapshot pelo Zenodo (DOI 10.5281/zenodo.24808940), depois de publicado
+download-zenodo:      ## o mesmo snapshot pelo Zenodo (DOI 10.5281/zenodo.24808940)
 	$(PY) scripts/download.py --source zenodo
 	$(PY) scripts/download.py --source ans --only ans_pda057
 

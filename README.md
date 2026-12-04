@@ -8,7 +8,7 @@
 [![Dados: CC BY 4.0](https://img.shields.io/badge/dados-CC%20BY%204.0-lightgrey)](LICENSE-DATA.md)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue)](requirements.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
-[![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)
+[![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/syneri-health/glosa-aberta/blob/main/notebooks/consulta-rapida.ipynb)
 
 [English version](README.en.md) · [Site de documentação](https://syneri-health.github.io/glosa-aberta/) · Leia o artigo que acompanha o estudo: LINK_DO_ARTIGO
@@ -124,9 +124,9 @@ Nenhuma tabela é publicada por município, por plano ou por operadora, e nenhum
 
 Use o arquivo [`CITATION.cff`](CITATION.cff) (o GitHub mostra o botão "Cite this repository"). O código e os dados têm DOIs próprios no Zenodo:
 
-- **Relatório técnico** (PDF com estrutura de artigo, em [`paper/`](paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)): DOI reservado [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890), que passa a resolver quando o registro for publicado. É a forma preferida de citar o estudo.
+- **Relatório técnico** (PDF com estrutura de artigo, em [`paper/`](paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)): DOI [10.5281/zenodo.24810890](https://doi.org/10.5281/zenodo.24810890). É a forma preferida de citar o estudo.
 - **Código** (todas as versões): [10.5281/zenodo.24808710](https://doi.org/10.5281/zenodo.24808710). Cada versão tem também um DOI próprio; a v1.0.2 é [10.5281/zenodo.24809768](https://doi.org/10.5281/zenodo.24809768).
-- **Dados** (snapshot dos parquets, v1.0.0): DOI reservado [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940), que passa a resolver quando o registro for publicado. Até lá, o snapshot está no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+- **Dados** (snapshot dos parquets, v1.0.0): DOI [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940). O mesmo snapshot também está no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
 
 Em texto:
 

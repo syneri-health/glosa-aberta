@@ -2,7 +2,7 @@
 
 *Atualizado em 04/12/2026.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710) [![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](https://github.com/syneri-health/glosa-aberta/blob/main/paper/glosa-aberta_relatorio-tecnico_v1.0.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710) [![Relatório técnico](https://img.shields.io/badge/relat%C3%B3rio%20t%C3%A9cnico-10.5281%2Fzenodo.24810890-011E48)](https://doi.org/10.5281/zenodo.24810890)
 
 Estudo aberto e reprodutível sobre glosa em 8 milhões de internações do TISS aberto da ANS, com eventos de 2025. Código, dados derivados e números conferíveis no [repositório](https://github.com/syneri-health/glosa-aberta); snapshot dos dados no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
 
