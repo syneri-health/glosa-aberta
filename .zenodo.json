@@ -4,7 +4,8 @@
   "creators": [
     {
       "name": "César, Leandro",
-      "affiliation": "Syneri"
+      "affiliation": "Syneri",
+      "orcid": "0009-0000-4805-0451"
     }
   ],
   "description": "<p><strong>Português.</strong> Estudo aberto e reprodutível sobre glosa em 8.004.199 internações do TISS aberto da ANS, segmento hospitalar, eventos de janeiro a dezembro de 2025, arquivos republicados em 09/11/2026. Inclui código, tabelas e figuras derivadas, o relatório completo, um recálculo à parte dos números principais e uma leitura adversarial. Os dados convertidos têm registro próprio no Zenodo. Cobertura do TISS incompleta e variável por operadora; não é estimativa nacional. Documentação: https://syneri-health.github.io/glosa-aberta/</p><p><strong>English.</strong> Open, reproducible study of claim denials (glosa) in 8,004,199 hospital stays from the open TISS data of ANS (Brazil), hospital segment, 2025 events, files republished on 09/11/2026. Includes code, derived tables and figures, the full report, a separate recalculation of the headline numbers and an adversarial reading. The converted data have their own Zenodo record. TISS coverage is incomplete and varies by operator; not a national estimate.</p>",

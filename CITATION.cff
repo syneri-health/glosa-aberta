@@ -6,6 +6,7 @@ authors:
   - family-names: "César"
     given-names: "Leandro"
     affiliation: "Syneri"
+    orcid: "https://orcid.org/0009-0000-4805-0451"
 version: "1.0.2"
 doi: "10.5281/zenodo.24808710"
 identifiers:
@@ -49,6 +50,7 @@ preferred-citation:
     - family-names: "César"
       given-names: "Leandro"
       affiliation: "Syneri"
+      orcid: "https://orcid.org/0009-0000-4805-0451"
   institution:
     name: "Syneri"
     city: "São Paulo"

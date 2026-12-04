@@ -57,11 +57,11 @@
   #v(0.6em)
   #text(font: "Montserrat", weight: "bold", size: 17pt, fill: marinho, hyphenate: false)[#set par(justify: false); #titulo]
   #v(0.9em)
-  #text(font: "Montserrat", weight: "semibold", size: 11pt)[Leandro César]
+  #text(font: "Montserrat", weight: "semibold", size: 11pt)[Leandro César] #link("https://orcid.org/0009-0000-4805-0451")[#box(baseline: 15%, circle(radius: 4.6pt, fill: rgb("#A6CE39"), inset: 0pt, align(center + horizon, text(font: "Montserrat", weight: "bold", size: 5pt, fill: white)[iD]))) #text(size: 9pt)[https://orcid.org/0009-0000-4805-0451]]
   #linebreak()
   #text(size: 9.5pt)[Syneri, São Paulo, Brasil]
   #linebreak()
-  #text(size: 9.5pt)[Correspondência: issues de #link("https://github.com/syneri-health/glosa-aberta")[github.com/syneri-health/glosa-aberta]]
+  #text(size: 9.5pt)[Correspondência: #link("mailto:leandro@syneri.ai")[leandro\@syneri.ai] · issues em #link("https://github.com/syneri-health/glosa-aberta")[github.com/syneri-health/glosa-aberta]]
   #v(0.5em)
   #text(size: 9.5pt, fill: cinza)[Relatório técnico, versão 1.0, 04/12/2026. Este documento não passou por revisão por pares. DOI: #link("https://doi.org/" + doi-relatorio)[#doi-relatorio]]
 ]
@@ -86,7 +86,7 @@
 #v(-0.3em)
 #text(size: 9.5pt, lang: "en")[
 *Objective.* To describe claim denials (_glosa_) in hospital stays using the open TISS data published by ANS, Brazil's regulator of private health plans, starting from a management request about volume and average ticket, and to show what these data can and cannot say.
-*Data.* 972 files of the TISS hospital segment, events from January to December 2025, edition of 09/11/2026, with 8,004,199 hospital stays.
+*Data.* 972 files of the TISS hospital segment, events from January to December 2025, release of November 9, 2026, with 8,004,199 hospital stays.
 *Methods.* Denial rate by value (denied amount divided by billed amount) and by count; separation, without correction, of stays with some item billed at about one thousand times the paid amount; sensitivity to extreme-value cuts; separate recalculation of the headline numbers and an adversarial reading.
 *Results.* In the raw data, the rate by value is 77.1%, a data quality finding rather than a rate: 23,902 stays (0.3%) hold R\$ 438.4 billion of the R\$ 457.6 billion denied. Without them, the rate is 12.4%; with extreme-value cuts between R\$ 250 thousand and R\$ 5 million, it is 6.6% to 7.2%. By count, 42.1% of stays have some denial, and among them the median denial is 4.7% of the billed amount. The median billed amount is R\$ 8,620 for stays paid with denial and R\$ 4,396 for stays paid without denial.
 *Conclusion.* The denial rate depends on how the data is treated, and the range shows sensitivity to the cut, not the true rate. The data has no denial per item, no reason, no operator and no provider, coverage is incomplete, and nothing here is a national estimate. The cut rules were defined after looking at the data.
@@ -126,7 +126,7 @@ O estudo é descritivo. Não estima perda nacional, não identifica motivo de gl
 
 == Medidas
 
-A *taxa de glosa em valor* é a soma da glosa dividida pela soma do valor informado no recorte. A *taxa em número* é o número de eventos com glosa maior que zero dividido pelo total de eventos. "Pago sem glosa" é o evento com glosa igual a zero e pago maior que zero; "pago com glosa", o evento com glosa e pago maiores que zero. O ticket médio é a média do valor informado por evento, mostrado ao lado da mediana.
+A *taxa de glosa em valor* é a soma da glosa dividida pela soma do valor informado no recorte. A *taxa em número* é o número de eventos com glosa maior que zero dividido pelo total de eventos. "Pago sem glosa" é o evento com glosa igual a zero e pago maior que zero; "pago com glosa", o evento com glosa e pago maiores que zero. O ticket médio é a média do valor informado por evento, mostrado ao lado da mediana. O *escopo painel*, usado na comparação com o PDA 057, é a população principal restrita a `LG_VALOR_PREESTABELECIDO = 0` e a eventos fechados, isto é, com `VL_EVENTO_PAGO + VL_EVENTO_GLOSA >= VL_EVENTO_INFORMADO - 1`, a regra de guia fechada da ficha do PDA 057 aplicada ao evento.
 
 == Separação dos registros em escala inválida
 
@@ -150,7 +150,7 @@ A análise foi separada da conferência. Os dez números principais foram recalc
 Em todos os resultados abaixo, a cobertura do TISS é incompleta e variável por operadora, e nenhum número é estimativa nacional.
 
 #figure(
-  image("../results/figures/destaque_taxa-depende-do-tratamento.png", height: 14cm),
+  image("../results/figures/destaque_taxa-depende-do-tratamento_sem-rodape.png", height: 12.5cm),
   caption: [A taxa de glosa em valor depende de como se trata o dado. Glosa dividida pelo valor cobrado, internações de 2025 no TISS aberto. A faixa de 6,6% a 7,2% mostra sensibilidade ao corte, não a taxa verdadeira.\ #fonte[Fonte: ANS, dados abertos do TISS hospitalar, arquivos de 09/11/2026 (1); 8.004.199 internações com eventos de janeiro a dezembro de 2025. Cortes definidos depois de ver os dados.]],
 ) <fig-destaque>
 
