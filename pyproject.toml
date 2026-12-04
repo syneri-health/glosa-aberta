@@ -1,6 +1,6 @@
 [project]
 name = "glosa-aberta"
-version = "1.0.0"
+version = "1.0.1"
 description = "An open, reproducible look at claim denials in Brazil's public TISS hospital data"
 readme = "README.md"
 license = "MIT"

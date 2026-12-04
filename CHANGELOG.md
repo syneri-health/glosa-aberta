@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 (2026-12-03)
+
+Só documentação e comunidade. Nenhum número mudou; os dados continuam no Release v1.0.0.
+
+- Site de documentação em https://syneri-health.github.io/glosa-aberta/ (MkDocs Material, português e inglês).
+- README com selos, figura de destaque, "Comece por aqui", sumário e Consulta rápida em DuckDB que lê os parquets do Release.
+- Notebook `notebooks/consulta-rapida.ipynb` (abre no Colab), que baixa o snapshot, confere o SHA-256 e reproduz a Consulta rápida.
+- Arquivos de comunidade: código de conduta, política de segurança com reporte privado, formulários de issue e modelo de pull request.
+- `codemeta.json`; `CITATION.cff` com o endereço do site e versão 1.0.1.
+
 ## 1.0.0 (2026-12-04)
 
 Primeira versão pública.

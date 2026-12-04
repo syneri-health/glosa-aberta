@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: "César"
     given-names: "Leandro"
-version: "1.0.0"
-date-released: "2026-12-04"
+version: "1.0.1"
+date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/syneri-health/glosa-aberta"
-url: "https://github.com/syneri-health/glosa-aberta"
+url: "https://syneri-health.github.io/glosa-aberta/"
 keywords:
   - glosa
   - claim denials
