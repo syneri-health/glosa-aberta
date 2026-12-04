@@ -47,9 +47,14 @@ Without installing anything: the notebook [`notebooks/consulta-rapida.ipynb`](ht
 
 ## How to cite
 
-Use [`CITATION.cff`](https://github.com/syneri-health/glosa-aberta/blob/main/CITATION.cff) (GitHub shows a "Cite this repository" button). As text:
+Use [`CITATION.cff`](https://github.com/syneri-health/glosa-aberta/blob/main/CITATION.cff) (GitHub shows a "Cite this repository" button). Code and data have their own Zenodo DOIs:
 
-> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.1, 2026. https://github.com/syneri-health/glosa-aberta. Data: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
+- **Code** (all versions): [10.5281/zenodo.24808710](https://doi.org/10.5281/zenodo.24808710). Each version also has its own DOI; v1.0.2 is [10.5281/zenodo.24809768](https://doi.org/10.5281/zenodo.24809768).
+- **Data** (parquet snapshot, v1.0.0): reserved DOI [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940), which resolves once the record is published. Until then, the snapshot is in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+
+As text:
+
+> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.2, 2026. Zenodo. https://doi.org/10.5281/zenodo.24808710. Data: César, Leandro. *glosa-aberta · snapshot dos dados do TISS hospitalar 2025 (ANS, republicação de 09/11/2026)*. Zenodo. https://doi.org/10.5281/zenodo.24808940. Original source: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
 
 ## Licenses
 

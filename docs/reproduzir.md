@@ -47,9 +47,14 @@ Sem instalar nada: o notebook [`notebooks/consulta-rapida.ipynb`](https://github
 
 ## Como citar
 
-Use o arquivo [`CITATION.cff`](https://github.com/syneri-health/glosa-aberta/blob/main/CITATION.cff) (o GitHub mostra o botão "Cite this repository"). Em texto:
+Use o arquivo [`CITATION.cff`](https://github.com/syneri-health/glosa-aberta/blob/main/CITATION.cff) (o GitHub mostra o botão "Cite this repository"). O código e os dados têm DOIs próprios no Zenodo:
 
-> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Versão 1.0.1, 2026. https://github.com/syneri-health/glosa-aberta. Dados: ANS, TISS hospitalar, eventos de 2025, republicação de 09/11/2026.
+- **Código** (todas as versões): [10.5281/zenodo.24808710](https://doi.org/10.5281/zenodo.24808710). Cada versão tem também um DOI próprio; a v1.0.2 é [10.5281/zenodo.24809768](https://doi.org/10.5281/zenodo.24809768).
+- **Dados** (snapshot dos parquets, v1.0.0): DOI reservado [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940), que passa a resolver quando o registro for publicado. Até lá, o snapshot está no [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+
+Em texto:
+
+> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Versão 1.0.2, 2026. Zenodo. https://doi.org/10.5281/zenodo.24808710. Dados: César, Leandro. *glosa-aberta · snapshot dos dados do TISS hospitalar 2025 (ANS, republicação de 09/11/2026)*. Zenodo. https://doi.org/10.5281/zenodo.24808940. Fonte original: ANS, TISS hospitalar, eventos de 2025, republicação de 09/11/2026.
 
 ## Licenças
 

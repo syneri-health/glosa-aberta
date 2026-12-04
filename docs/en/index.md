@@ -2,6 +2,8 @@
 
 *Updated on 04/12/2026.*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
+
 An open, reproducible study of claim denials (*glosa*) in 8 million hospital stays from the open TISS data of ANS (Brazil), with events from 2025. Code, derived data and checkable numbers in the [repository](https://github.com/syneri-health/glosa-aberta); data snapshot in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0). The Portuguese version prevails if the two differ.
 
 ![Bar chart (in Portuguese): the denial rate by value is 77.1% in the raw data, 12.4% without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount, 6.9% also without stays of R$ 1 million or more, and 6.6% to 7.2% with cuts between R$ 250 thousand and R$ 5 million](../assets/figures/destaque_taxa-depende-do-tratamento.png)

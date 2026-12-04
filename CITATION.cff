@@ -7,6 +7,19 @@ authors:
     given-names: "Leandro"
     affiliation: "Syneri"
 version: "1.0.2"
+doi: "10.5281/zenodo.24808710"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24808710"
+    description: "DOI conceito (todas as versões) / concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24809768"
+    description: "DOI da versão 1.0.2 / version 1.0.2 DOI"
+  - type: doi
+    value: "10.5281/zenodo.24808940"
+    description: "DOI do snapshot dos dados / data snapshot DOI"
+  - type: url
+    value: "https://github.com/syneri-health/glosa-aberta"
 date-released: "2026-12-04"
 license: MIT
 repository-code: "https://github.com/syneri-health/glosa-aberta"

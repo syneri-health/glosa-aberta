@@ -7,6 +7,7 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA.md)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue)](requirements.txt)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808710.svg)](https://doi.org/10.5281/zenodo.24808710)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/syneri-health/glosa-aberta/blob/main/notebooks/consulta-rapida.ipynb)
 
 [Versão em português](README.md) (the Portuguese version prevails if the two differ) · [Documentation site](https://syneri-health.github.io/glosa-aberta/en/) · Read the article that accompanies the study: LINK_DO_ARTIGO
@@ -119,9 +120,14 @@ No table is published by municipality, health plan or operator, and no provider 
 
 ## How to cite
 
-Use [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button). As text:
+Use [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button). Code and data have their own Zenodo DOIs:
 
-> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.1, 2026. https://github.com/syneri-health/glosa-aberta. Data: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
+- **Code** (all versions): [10.5281/zenodo.24808710](https://doi.org/10.5281/zenodo.24808710). Each version also has its own DOI; v1.0.2 is [10.5281/zenodo.24809768](https://doi.org/10.5281/zenodo.24809768).
+- **Data** (parquet snapshot, v1.0.0): reserved DOI [10.5281/zenodo.24808940](https://doi.org/10.5281/zenodo.24808940), which resolves once the record is published. Until then, the snapshot is in [Release v1.0.0](https://github.com/syneri-health/glosa-aberta/releases/tag/v1.0.0).
+
+As text:
+
+> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.2, 2026. Zenodo. https://doi.org/10.5281/zenodo.24808710. Data: César, Leandro. *glosa-aberta · snapshot dos dados do TISS hospitalar 2025 (ANS, republicação de 09/11/2026)*. Zenodo. https://doi.org/10.5281/zenodo.24808940. Original source: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
 
 ## Licenses
 
