@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Método / Methodology"
+    url: https://github.com/syneri-health/glosa-aberta/blob/main/docs/metodo.md
+    about: "Como o estudo foi feito e como reproduzir. / How the study was done and how to reproduce it."
+  - name: "Limites / Limitations"
+    url: https://github.com/syneri-health/glosa-aberta/blob/main/docs/limites.md
+    about: "O que a base não permite concluir. / What the data does not allow concluding."
+  - name: "Segurança ou dado sensível / Security or sensitive data"
+    url: https://github.com/syneri-health/glosa-aberta/security/advisories/new
+    about: "Reporte privado, não use issue pública. / Private report, do not use a public issue."

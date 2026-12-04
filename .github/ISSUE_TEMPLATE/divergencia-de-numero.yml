@@ -1,0 +1,69 @@
+name: "Divergência de número / Number discrepancy"
+description: "Um número que você obteve não bate com o publicado. / A number you obtained does not match the published one."
+title: "[Divergência] "
+labels: ["divergencia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por conferir. Antes de abrir, rode `make check-numbers` e, se usou os arquivos da ANS, `make verify-hashes`. Veja `docs/resultados.md` para a tabela e o script de cada número.
+        Thanks for checking. Before opening, run `make check-numbers` and, if you used the ANS files, `make verify-hashes`. See `docs/results.md` for each number's table and script.
+  - type: input
+    id: numero
+    attributes:
+      label: "Número / Number"
+      description: "Qual número e onde ele aparece (README, docs/relatorio.md, figura). / Which number and where it appears."
+      placeholder: "Ex.: taxa de glosa em valor do principal, 12,4% (README, achado 3)"
+    validations:
+      required: true
+  - type: input
+    id: tabela
+    attributes:
+      label: "Tabela ou arquivo / Table or file"
+      placeholder: "results/tables/q5_cenarios_taxa_glosa.csv"
+    validations:
+      required: true
+  - type: input
+    id: script
+    attributes:
+      label: "Script / Script"
+      placeholder: "analysis/01_qualidade_escala.py"
+    validations:
+      required: true
+  - type: dropdown
+    id: versao_dados
+    attributes:
+      label: "Versão dos dados / Data version"
+      options:
+        - "Snapshot do Release v1.0.0 (make download-release) / Release v1.0.0 snapshot"
+        - "Download da ANS (make download) / ANS download"
+    validations:
+      required: true
+  - type: input
+    id: data_download
+    attributes:
+      label: "Data do download da ANS e saída de make verify-hashes (se aplicável) / ANS download date and make verify-hashes output (if applicable)"
+  - type: textarea
+    id: comando
+    attributes:
+      label: "Comando rodado / Command run"
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: esperado
+    attributes:
+      label: "Valor esperado (publicado) / Expected (published) value"
+    validations:
+      required: true
+  - type: input
+    id: obtido
+    attributes:
+      label: "Valor obtido / Obtained value"
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: "Ambiente (Python, DuckDB, pandas) / Environment"
+      render: shell

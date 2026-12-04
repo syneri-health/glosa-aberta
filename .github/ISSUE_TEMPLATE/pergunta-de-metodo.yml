@@ -1,0 +1,23 @@
+name: "Pergunta de método / Method question"
+description: "Dúvida sobre definição, regra de corte, leitura ou limite do estudo. / Question about a definition, cut rule, reading or limitation."
+title: "[Método] "
+labels: ["metodo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Veja antes `docs/metodo.md`, `docs/limites.md` e `docs/definicoes.md`. / Please check `docs/methodology.md`, `docs/limitations.md` and `docs/definitions.md` first.
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: "Pergunta / Question"
+    validations:
+      required: true
+  - type: input
+    id: referencia
+    attributes:
+      label: "Trecho, tabela ou script relacionado / Related section, table or script"
+  - type: textarea
+    id: contexto
+    attributes:
+      label: "Contexto (opcional) / Context (optional)"
