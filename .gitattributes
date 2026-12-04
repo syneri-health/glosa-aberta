@@ -1,0 +1,4 @@
+# Preserva os bytes originais (SHA-256 do manifesto e diff exato das tabelas)
+*.csv -text
+*.png binary
+*.parquet binary
