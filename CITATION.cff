@@ -8,6 +8,8 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-04"
 license: MIT
+repository-code: "https://github.com/syneri-health/glosa-aberta"
+url: "https://github.com/syneri-health/glosa-aberta"
 keywords:
   - glosa
   - claim denials

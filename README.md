@@ -65,7 +65,7 @@ Nenhuma tabela é publicada por município, por plano ou por operadora, e nenhum
 
 Use o arquivo [`CITATION.cff`](CITATION.cff) (o GitHub mostra o botão "Cite this repository"). Em texto:
 
-> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Versão 1.0.0, 2026. Dados: ANS, TISS hospitalar, eventos de 2025, republicação de 09/11/2026.
+> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Versão 1.0.0, 2026. https://github.com/syneri-health/glosa-aberta. Dados: ANS, TISS hospitalar, eventos de 2025, republicação de 09/11/2026.
 
 ## Licenças
 

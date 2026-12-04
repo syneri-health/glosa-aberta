@@ -32,10 +32,10 @@ MANIFEST = REPO / "manifest" / "MANIFESTO.csv"
 SUMS = REPO / "data" / "SHA256SUMS"
 # Endereço dos assets do Release. Ajustável por variável de ambiente.
 RELEASE_URL = os.environ.get(
-    "GLOSA_RELEASE_URL", "https://github.com/OWNER/glosa-aberta/releases/download/v1.0.0"
+    "GLOSA_RELEASE_URL", "https://github.com/syneri-health/glosa-aberta/releases/download/v1.0.0"
 )
 ANS_TYPES = {"ans_tiss_hospitalar", "ans_tiss_dicionario", "ans_pda057", "govbr_ficha_pda057"}
-USER_AGENT = "glosa-aberta/1.0 (+https://github.com/)"
+USER_AGENT = "glosa-aberta/1.0 (+https://github.com/syneri-health/glosa-aberta)"
 
 
 def sha256(path):

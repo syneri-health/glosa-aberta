@@ -65,7 +65,7 @@ No table is published by municipality, health plan or operator, and no provider 
 
 Use [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button). As text:
 
-> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.0, 2026. Data: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
+> César, Leandro. *glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data*. Version 1.0.0, 2026. https://github.com/syneri-health/glosa-aberta. Data: ANS, TISS hospital segment, 2025 events, republished on 09/11/2026.
 
 ## Licenses
 
