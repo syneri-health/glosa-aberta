@@ -1,0 +1,705 @@
+{
+  "descricao": "Números principais do estudo e tolerância declarada. Fonte de cada valor: tabela de results/tables (gerada por analysis/) e, quando existe, o mesmo número no recálculo feito à parte por review/recalculate.py. 'tolerancia_abs' vale para a comparação com a tabela; 'recalculo.tolerancia_abs' cobre o arredondamento a 6 casas do recálculo. 'texto' é a forma usada no README e é conferida contra o valor.",
+  "edicao_dados": "ANS, TISS hospitalar, eventos de 2025, arquivos com data de servidor de 09/11/2026",
+  "versao": "1.0.0",
+  "numeros": [
+    {
+      "id": "bruto_eventos",
+      "descricao": "Eventos de internação na base bruta",
+      "valor": 8004199,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "eventos",
+        "filtro": {
+          "cenario": "0 bruto (todos)"
+        }
+      },
+      "texto": "8.004.199",
+      "formato": "int",
+      "recalculo": {
+        "numero": "1",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "bruto_soma_informado",
+      "descricao": "Soma do valor informado, bruto (R$)",
+      "valor": 593500164637.41,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "informado",
+        "filtro": {
+          "cenario": "0 bruto (todos)"
+        }
+      },
+      "texto": "593,5",
+      "formato": "bi1",
+      "recalculo": {
+        "numero": "1",
+        "item": "soma_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "bruto_soma_glosa",
+      "descricao": "Soma da glosa, bruto (R$)",
+      "valor": 457556211170.37,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "glosa",
+        "filtro": {
+          "cenario": "0 bruto (todos)"
+        }
+      },
+      "texto": "457,6",
+      "formato": "bi1",
+      "recalculo": {
+        "numero": "1",
+        "item": "soma_glosa",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "bruto_taxa_valor",
+      "descricao": "Taxa de glosa em valor no dado bruto (achado de qualidade do dado, não taxa)",
+      "valor": 0.7709453820453563,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "cenario": "0 bruto (todos)"
+        }
+      },
+      "texto": "77,1%",
+      "formato": "pct1"
+    },
+    {
+      "id": "r2_eventos",
+      "descricao": "Eventos R2 (item com informado cerca de 1.000 vezes o pago)",
+      "valor": 23902,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "q2_classes_escala.csv",
+        "coluna": "eventos",
+        "filtro": {
+          "evento_escala": "true"
+        },
+        "agregacao": "sum"
+      },
+      "texto": "23.902",
+      "formato": "int",
+      "recalculo": {
+        "numero": "2",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "r2_soma_glosa",
+      "descricao": "Glosa dos eventos R2 (R$)",
+      "valor": 438423926278.76,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "q2_classes_escala.csv",
+        "coluna": "glosa",
+        "filtro": {
+          "evento_escala": "true"
+        },
+        "agregacao": "sum"
+      },
+      "texto": "438,4",
+      "formato": "bi1",
+      "recalculo": {
+        "numero": "2",
+        "item": "soma_glosa",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "principal_eventos",
+      "descricao": "Eventos da população principal (bruto menos R2)",
+      "valor": 7980297,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "eventos",
+        "filtro": {
+          "cenario": "1 sem evento_escala"
+        }
+      },
+      "texto": "7.980.297",
+      "formato": "int",
+      "recalculo": {
+        "numero": "3",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "principal_taxa_valor",
+      "descricao": "Taxa de glosa em valor, principal, sem corte",
+      "valor": 0.12373569728207778,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "cenario": "1 sem evento_escala"
+        }
+      },
+      "texto": "12,4%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "3",
+        "item": "taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "principal_taxa_numero",
+      "descricao": "Taxa de glosa em número de eventos, principal",
+      "valor": 0.42134935579465277,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "taxa_glosa_eventos",
+        "filtro": {
+          "cenario": "1 sem evento_escala"
+        }
+      },
+      "texto": "42,1%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "3",
+        "item": "taxa_numero",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "s1_eventos",
+      "descricao": "Eventos de S1 (principal com informado < R$ 1 mi)",
+      "valor": 7975313,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "eventos",
+        "filtro": {
+          "cenario": "4 = 1 e informado < 1 mi (sensibilidade)"
+        }
+      },
+      "texto": "7.975.313",
+      "formato": "int",
+      "recalculo": {
+        "numero": "4",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "s1_taxa_valor",
+      "descricao": "Taxa de glosa em valor, S1 (corte em R$ 1 mi)",
+      "valor": 0.06917858016057653,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "q5_cenarios_taxa_glosa.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "cenario": "4 = 1 e informado < 1 mi (sensibilidade)"
+        }
+      },
+      "texto": "6,9%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "4",
+        "item": "taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "limiar_250mil_taxa_valor",
+      "descricao": "Taxa em valor com corte de informado em R$ 250 mil (limite inferior da faixa)",
+      "valor": 0.06646927614581406,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "D_limiares_informado.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "corte": "250_mil",
+          "semestre": "ano"
+        }
+      },
+      "texto": "6,6%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "11",
+        "item": "lim250000_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "limiar_5mi_taxa_valor",
+      "descricao": "Taxa em valor com corte de informado em R$ 5 mi (limite superior da faixa)",
+      "valor": 0.07185970765070913,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "D_limiares_informado.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "corte": "5_mi",
+          "semestre": "ano"
+        }
+      },
+      "texto": "7,2%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "11",
+        "item": "lim5000000_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "mediana_pct_glosado",
+      "descricao": "Mediana do percentual glosado do informado, eventos com glosa e informado positivo",
+      "valor": 0.04678612408625282,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "B_pct_glosado_quantis.csv",
+        "coluna": "p_p50",
+        "filtro": {
+          "recorte": "total",
+          "valor_recorte": "todos"
+        }
+      },
+      "texto": "4,7%",
+      "formato": "pct1"
+    },
+    {
+      "id": "glosa_lt1pct_prop_eventos",
+      "descricao": "Proporção dos eventos com glosa que perdem menos de 1% do informado",
+      "valor": 0.27263075343205173,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "B_pct_glosado_faixas.csv",
+        "coluna": "prop_eventos_com_glosa",
+        "filtro": {
+          "populacao": "principal",
+          "faixa": "a_<1%"
+        }
+      },
+      "texto": "27,3%",
+      "formato": "pct1"
+    },
+    {
+      "id": "glosa_lt1pct_prop_glosa",
+      "descricao": "Parte do valor glosado nesses eventos",
+      "valor": 0.0031357948420634965,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "B_pct_glosado_faixas.csv",
+        "coluna": "prop_glosa",
+        "filtro": {
+          "populacao": "principal",
+          "faixa": "a_<1%"
+        }
+      },
+      "texto": "0,3%",
+      "formato": "pct1"
+    },
+    {
+      "id": "pago_sem_glosa_eventos",
+      "descricao": "Eventos pagos sem glosa, principal",
+      "valor": 3763396,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "volume_eventos",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_sem_glosa"
+        }
+      },
+      "texto": "3.763.396",
+      "formato": "int",
+      "recalculo": {
+        "numero": "5",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "pago_sem_glosa_mediana_informado",
+      "descricao": "Mediana do informado, pagos sem glosa (R$)",
+      "valor": 4396.39,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "mediana_informado",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_sem_glosa"
+        }
+      },
+      "texto": "4.396",
+      "formato": "int",
+      "recalculo": {
+        "numero": "5",
+        "item": "mediana_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "pago_sem_glosa_media_informado",
+      "descricao": "Média do informado, pagos sem glosa (R$)",
+      "valor": 13201.88,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "ticket_medio_informado",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_sem_glosa"
+        }
+      },
+      "recalculo": {
+        "numero": "5",
+        "item": "media_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "pago_com_glosa_eventos",
+      "descricao": "Eventos pagos com glosa, principal",
+      "valor": 3082585,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "volume_eventos",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_com_glosa"
+        }
+      },
+      "texto": "3.082.585",
+      "formato": "int",
+      "recalculo": {
+        "numero": "6",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "pago_com_glosa_mediana_informado",
+      "descricao": "Mediana do informado, pagos com glosa (R$)",
+      "valor": 8620.04,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "mediana_informado",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_com_glosa"
+        }
+      },
+      "texto": "8.620",
+      "formato": "int",
+      "recalculo": {
+        "numero": "6",
+        "item": "mediana_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "pago_com_glosa_media_informado",
+      "descricao": "Média do informado, pagos com glosa (R$)",
+      "valor": 26452.82,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "B_resumo_executivo.csv",
+        "coluna": "ticket_medio_informado",
+        "filtro": {
+          "populacao": "principal",
+          "grupo": "pago_com_glosa"
+        }
+      },
+      "recalculo": {
+        "numero": "6",
+        "item": "media_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "ge1mi_glosa99_eventos",
+      "descricao": "Eventos do principal com informado de R$ 1 mi ou mais e glosa de 99% ou mais",
+      "valor": 564,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "D_eventos_ge1mi_glosa99.csv",
+        "coluna": "n_eventos",
+        "filtro": {
+          "dimensao": "total",
+          "grupo": "glosa99"
+        }
+      },
+      "texto": "564",
+      "formato": "int",
+      "recalculo": {
+        "numero": "12",
+        "item": "eventos",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "ge1mi_glosa99_prop_glosa",
+      "descricao": "Parte da glosa do principal nesses 564 eventos",
+      "valor": 0.5899216053911805,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "D_eventos_ge1mi_glosa99.csv",
+        "coluna": "prop_glosa_do_principal",
+        "filtro": {
+          "dimensao": "total",
+          "grupo": "glosa99"
+        }
+      },
+      "texto": "59,0%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "12",
+        "item": "pct_glosa_principal",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "painel_2025s1_taxa_valor",
+      "descricao": "Escopo painel, 1º semestre, taxa em valor",
+      "valor": 0.09319510523597291,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "E_tiss_taxas.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "semestre_periodo_pda": "2025-01",
+          "recorte": "total",
+          "populacao": "escopo_painel"
+        }
+      },
+      "texto": "9,3%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "7",
+        "item": "painel_principal_2025S1_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "painel_2025s2_taxa_valor",
+      "descricao": "Escopo painel, 2º semestre, taxa em valor",
+      "valor": 0.2298232926484627,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "E_tiss_taxas.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "semestre_periodo_pda": "2025-02",
+          "recorte": "total",
+          "populacao": "escopo_painel"
+        }
+      },
+      "texto": "23,0%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "7",
+        "item": "painel_principal_2025S2_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "painel_s1_2025s1_taxa_valor",
+      "descricao": "Escopo painel com corte S1, 1º semestre",
+      "valor": 0.08781633631752417,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "E_tiss_taxas.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "semestre_periodo_pda": "2025-01",
+          "recorte": "total",
+          "populacao": "escopo_painel_s1"
+        }
+      },
+      "texto": "8,8%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "7",
+        "item": "painel_S1_2025S1_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "painel_s1_2025s2_taxa_valor",
+      "descricao": "Escopo painel com corte S1, 2º semestre",
+      "valor": 0.0724229036251167,
+      "tipo": "taxa",
+      "tolerancia_abs": 1e-09,
+      "fonte": {
+        "tabela": "E_tiss_taxas.csv",
+        "coluna": "taxa_glosa_valor",
+        "filtro": {
+          "semestre_periodo_pda": "2025-02",
+          "recorte": "total",
+          "populacao": "escopo_painel_s1"
+        }
+      },
+      "texto": "7,2%",
+      "formato": "pct1",
+      "recalculo": {
+        "numero": "7",
+        "item": "painel_S1_2025S2_taxa_valor",
+        "tolerancia_abs": 5e-07
+      }
+    },
+    {
+      "id": "p99_9_informado",
+      "descricao": "Percentil 99,9 do informado (principal, informado > 0), R$",
+      "valor": 588603.95,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "D_cortes_outliers.csv",
+        "coluna": "valor_ou_eventos",
+        "filtro": {
+          "item": "p99_9_continuo"
+        }
+      },
+      "recalculo": {
+        "numero": "8",
+        "item": "p99_9_informado",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "abc_c1_soma",
+      "descricao": "Curva ABC, critério 1, eventos com glosa: soma do informado dos itens (R$)",
+      "valor": 84500634593.63,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "C_01_classes.csv",
+        "coluna": "total_valor_positivo",
+        "filtro": {
+          "curva": "c1_com",
+          "cenario": "principal",
+          "classe": "A"
+        }
+      },
+      "texto": "84,5",
+      "formato": "bi1",
+      "recalculo": {
+        "numero": "9",
+        "item": "crit1_inf_soma_total",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "abc_c1_classeA",
+      "descricao": "Curva ABC, critério 1: chaves na classe A",
+      "valor": 125,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "C_01_classes.csv",
+        "coluna": "n_chaves",
+        "filtro": {
+          "curva": "c1_com",
+          "cenario": "principal",
+          "classe": "A"
+        }
+      },
+      "texto": "125",
+      "formato": "int",
+      "recalculo": {
+        "numero": "9",
+        "item": "classeA_cum_le_80",
+        "tolerancia_abs": 0
+      }
+    },
+    {
+      "id": "abc_c2_soma",
+      "descricao": "Curva ABC, critério 2: soma positiva de informado menos pago (R$)",
+      "valor": 18657063057.13,
+      "tipo": "reais",
+      "tolerancia_abs": 0.005,
+      "fonte": {
+        "tabela": "C_01_classes.csv",
+        "coluna": "total_valor_positivo",
+        "filtro": {
+          "curva": "c2_pos",
+          "cenario": "principal",
+          "classe": "A"
+        }
+      },
+      "texto": "18,7",
+      "formato": "bi1",
+      "recalculo": {
+        "numero": "10",
+        "item": "crit2_dpos_soma_total",
+        "tolerancia_abs": 0.005
+      }
+    },
+    {
+      "id": "abc_c2_classeA",
+      "descricao": "Curva ABC, critério 2: chaves na classe A",
+      "valor": 4,
+      "tipo": "contagem",
+      "tolerancia_abs": 0,
+      "fonte": {
+        "tabela": "C_01_classes.csv",
+        "coluna": "n_chaves",
+        "filtro": {
+          "curva": "c2_pos",
+          "cenario": "principal",
+          "classe": "A"
+        }
+      },
+      "texto": "4",
+      "formato": "int",
+      "recalculo": {
+        "numero": "10",
+        "item": "classeA_cum_le_80",
+        "tolerancia_abs": 0
+      }
+    }
+  ]
+}

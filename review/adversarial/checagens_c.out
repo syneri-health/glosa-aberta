@@ -1,0 +1,7 @@
+   com_glosa        pop  total_bi  pct_t98  pct_t63
+0      False  principal     70.28    0.506    0.326
+1      False         s1     44.10    0.218    0.517
+2       True  principal     84.50    0.212    0.545
+3       True         s1     63.98    0.161    0.545
+   n_564  prop_glosa_principal  tv_sem_564
+0    564              0.589922    0.054746

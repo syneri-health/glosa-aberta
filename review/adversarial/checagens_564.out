@@ -1,0 +1,23 @@
+                       NM_MODALIDADE   PORTE   sem2    n  glosa_bi
+0  Seguradora Especializada Em Saúde  GRANDE   True  479      9.62
+1                  Medicina De Grupo  GRANDE   True   68      1.30
+2  Seguradora Especializada Em Saúde  GRANDE  False   12      0.29
+3                  Medicina De Grupo  GRANDE  False    2      0.03
+4                 Cooperativa Médica   MÉDIO  False    1      0.03
+5                 Cooperativa Médica  GRANDE  False    1      0.00
+6                 Cooperativa Médica  GRANDE   True    1      0.00
+   ANO_MES_EVENTO    n  glosa_bi
+0         2025-01    4      0.08
+1         2025-02    2      0.03
+2         2025-03    3      0.11
+3         2025-04    3      0.02
+4         2025-05    2      0.10
+5         2025-06    2      0.02
+6         2025-07   10      0.36
+7         2025-08   18      0.42
+8         2025-09   69      2.23
+9         2025-10  200      4.51
+10        2025-11  184      3.00
+11        2025-12   67      0.42
+   prop_bloco_74139  prop_inf_inteiro  prop_pago_pos
+0           0.54078           0.41844       0.994681

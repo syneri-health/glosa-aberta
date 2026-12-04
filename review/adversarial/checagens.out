@@ -1,0 +1,110 @@
+
+## totais principal / S1 (recontagem)
+         n        tv        tn     n_s1     tv_s1
+0  7980297  0.123736  0.421349  7975313  0.069179
+
+## limiar de S1 alternativo
+       lim  n_fora        tv
+0   250000   29824  0.066469
+1   500000    9746  0.068220
+2  1000000    4984  0.069179
+3  2000000    3661  0.070240
+4  5000000    2417  0.071860
+
+## todos_mult10 (informado múltiplo de 10 em todos os itens) dentro de S1
+   todos_mult10        n           inf          pago         glosa        tv        tn
+0         False  7710334  1.061633e+11  8.546693e+10  7.319803e+09  0.068949  0.430670
+1          True   264979  1.752171e+09  1.331964e+09  1.456383e+08  0.083119  0.148721
+
+## S1 sem todos_mult10
+         tv
+0  0.068949
+
+## eventos >= 1 mi no principal: por semestre, modalidade, porte
+     sem2                      NM_MODALIDADE    PORTE     n  inf_bi  glosa_bi  pago_bi
+0    True  Seguradora Especializada Em Saúde   GRANDE  2099   26.16      9.76    0.246
+1   False  Seguradora Especializada Em Saúde   GRANDE  1334   12.64      0.33    0.240
+2    True                  Medicina De Grupo   GRANDE   430    4.01      1.36    0.213
+3   False                  Medicina De Grupo   GRANDE   401    2.60      0.07    0.235
+4    True                 Cooperativa Médica   GRANDE   114    0.27      0.02    0.161
+5   False                         Autogestão   GRANDE   168    0.27      0.03    0.243
+6    True                         Autogestão   GRANDE   166    0.27      0.02    0.244
+7   False                 Cooperativa Médica   GRANDE    79    0.16      0.01    0.084
+8   False                 Cooperativa Médica    MÉDIO    19    0.06      0.03    0.022
+9   False                         Autogestão    MÉDIO    37    0.06      0.01    0.053
+10   True                         Autogestão    MÉDIO    34    0.05      0.00    0.042
+11   True                         Autogestão  PEQUENO    18    0.03      0.00    0.028
+
+## eventos >= 1 mi: glosa >= 99% do informado
+   glosa99     n  glosa_bi  inf_bi
+0     True   564     11.29   11.31
+1    False  4420      0.38   35.40
+
+## eventos >= 1 mi: por mês
+   ANO_MES_EVENTO     n  inf_bi
+0         2025-01   163    0.80
+1         2025-02   418    3.98
+2         2025-03   605    4.98
+3         2025-04   632    5.31
+4         2025-05   130    0.39
+5         2025-06   131    0.39
+6         2025-07  1105   11.73
+7         2025-08   435    2.88
+8         2025-09   182    2.46
+9         2025-10   359    5.36
+10        2025-11   482    5.84
+11        2025-12   342    2.58
+
+## RR: efeito dos maiores eventos
+   n_ge1mi    inf_ge1mi     gl_ge1mi      max_inf
+0        1  34073960.98  34060464.78  34073960.98
+
+## UFs onde S1 > principal
+  UF_PRESTADOR      tv_p     tv_s1
+0           AL  0.097305  0.121003
+1           CE  0.054429  0.059833
+2           MA  0.093673  0.109910
+3           PA  0.085799  0.102630
+4           RO  0.080498  0.085909
+5           SE  0.084967  0.091391
+
+## H recálculo: caráter de atendimento
+    car        n        tv        tn     tv_s1
+0     1  4751597  0.082296  0.387245  0.062637
+1     2  3196581  0.177106  0.470530  0.073544
+2  nulo    32119  0.386408  0.571967  0.425228
+
+## A recálculo: pago=0 e glosa=0 (principal e S1)
+        n           inf         media  fechados    n_s1        inf_s1     media_s1  fech_inf_le1
+0  854408  2.056571e+10  24070.125056   47805.0  853327  7.941294e+09  9306.273077       47805.0
+
+## taxa em número por corte
+           corte        tn
+0          bruto  0.423077
+1      principal  0.421349
+2  escopo_painel  0.469482
+## taxa em número por corte
+           corte        tn
+0          bruto  0.423077
+1      principal  0.421349
+2  escopo_painel  0.469482
+
+## pacotes do topo: nº de UFs e de municípios prestadores distintos
+  CD_PROCEDIMENTO    n_ev  n_uf  n_mun  n_mod  n_porte  dummy
+0        64150330  124325    21    113      2        2      1
+1        64618366   57544    19     93      2        2      1
+2        84561866    3059    20     65      3        2      1
+3        84451823    2020    15     38      3        3      1
+4        84431520    1375    20     51      2        1      1
+
+## pacotes do topo: participação do maior município no nº de eventos do código
+  CD_PROCEDIMENTO  prop_maior_mun
+0        64150330        0.402711
+1        64618366        0.320902
+2        84431520        0.359273
+3        84451823        0.540099
+4        84561866        0.387055
+
+## classe pública de G: quantos eventos >= 1 mi explicam a queda (via contagem principal - S1 da tabela)
+   eventos
+0        7
