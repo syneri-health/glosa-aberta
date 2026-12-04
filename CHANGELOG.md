@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2 (2026-12-04)
+
+Ajustes de texto e arquivamento. Nenhum número mudou; os dados continuam no Release v1.0.0.
+
+- Termo único para os registros separados: "23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago", no README, no site e no perfil da organização; figura de destaque na versão v4.
+- Site: título descritivo, logo com texto alternativo e link absoluto, data de atualização e situação do pedido pela LAI em 04/12/2026.
+- `.zenodo.json` para o arquivamento do código no Zenodo; `CITATION.cff` coerente com ele.
+- `scripts/download.py --source zenodo` (e `make download-zenodo`): o snapshot pelo registro do Zenodo, DOI 10.5281/zenodo.24808940, conferido contra o mesmo `data/SHA256SUMS`.
+
 ## 1.0.1 (2026-12-03)
 
 Só documentação e comunidade. Nenhum número mudou; os dados continuam no Release v1.0.0.

@@ -5,8 +5,9 @@ type: software
 authors:
   - family-names: "César"
     given-names: "Leandro"
-version: "1.0.1"
-date-released: "2026-12-03"
+    affiliation: "Syneri"
+version: "1.0.2"
+date-released: "2026-12-04"
 license: MIT
 repository-code: "https://github.com/syneri-health/glosa-aberta"
 url: "https://syneri-health.github.io/glosa-aberta/"
@@ -26,6 +27,14 @@ abstract: >-
   the full report, a separate recalculation of the headline numbers and an
   adversarial reading.
 references:
+  - type: data
+    title: "glosa-aberta · snapshot dos dados do TISS hospitalar 2025 (ANS, republicação de 09/11/2026)"
+    doi: "10.5281/zenodo.24808940"
+    authors:
+      - family-names: "César"
+        given-names: "Leandro"
+        affiliation: "Syneri"
+    version: "1.0.0"
   - type: data
     title: "Dados abertos do Padrão TISS: Procedimentos Hospitalares por UF"
     authors:
