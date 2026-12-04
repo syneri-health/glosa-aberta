@@ -18,3 +18,6 @@ Thumbs.db
 .env
 # notas de revisão local, não publicadas
 REVIEW_NOTES.md
+notebooks/dados/
+site/
+docs/assets/figures/
