@@ -1,0 +1,4 @@
+numero_tabela,codigo,descricao,fonte_xsd
+41,1,Hospitalar,tissSimpleTypesV4_03_00.xsd
+41,2,Hospital-Dia,tissSimpleTypesV4_03_00.xsd
+41,3,Domiciliar,tissSimpleTypesV4_03_00.xsd

@@ -1,0 +1,6 @@
+numero_tabela,codigo,descricao,fonte_xsd
+57,1,Clínica,tissSimpleTypesV4_03_00.xsd
+57,2,Cirúrgica,tissSimpleTypesV4_03_00.xsd
+57,3,Obstétrica,tissSimpleTypesV4_03_00.xsd
+57,4,Pediátrica,tissSimpleTypesV4_03_00.xsd
+57,5,Psiquiátrica,tissSimpleTypesV4_03_00.xsd
