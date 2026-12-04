@@ -7,7 +7,7 @@ export GLOSA_DATA_DIR ?= $(CURDIR)/data
 ANALYSES := 01_qualidade_escala 10_A_reconciliacao 11_B_glosa_eventos 12_D_sensibilidade 13_E_pda057 \
             14_G_item5_cnes 15_H_clinicas 16_D_limiares 20_C_abc 21_C_rotulos
 
-.PHONY: setup download download-release verify-hashes verify-release convert profile analyze figures \
+.PHONY: setup download download-release download-zenodo verify-hashes verify-release convert profile analyze figures \
         check-numbers recalculate test lint all reproduce clean-tmp
 
 setup:                ## cria .venv com as versões fixadas
@@ -19,6 +19,10 @@ download:             ## baixa os 972 zips, o dicionário e o PDA 057 da ANS (po
 
 download-release:     ## baixa o snapshot dos parquets (reprodução exata) e o PDA 057 da ANS
 	$(PY) scripts/download.py --source release
+	$(PY) scripts/download.py --source ans --only ans_pda057
+
+download-zenodo:      ## o mesmo snapshot pelo Zenodo (DOI 10.5281/zenodo.24808940), depois de publicado
+	$(PY) scripts/download.py --source zenodo
 	$(PY) scripts/download.py --source ans --only ans_pda057
 
 verify-hashes:        ## confere o SHA-256 dos arquivos da ANS já baixados, sem baixar

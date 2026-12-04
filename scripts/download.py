@@ -1,18 +1,21 @@
 """Baixa os dados do estudo e confere o SHA-256 de cada arquivo.
 
-Duas fontes:
+Três fontes:
 
   --source ans       arquivos originais da ANS listados em manifest/MANIFESTO.csv (972 zips do TISS
                      hospitalar 2025, dicionário e PDA 057). A ANS republica e sobrescreve arquivos:
                      se o SHA-256 não bater, a edição mudou e os números podem mudar.
   --source release   snapshot dos parquets convertidos, publicado como assets do GitHub Release v1.0.0
                      e conferido contra data/SHA256SUMS. É o caminho para reprodução exata.
+  --source zenodo    o mesmo snapshot, arquivado no Zenodo (DOI 10.5281/zenodo.24808940), conferido
+                     contra o mesmo data/SHA256SUMS. Fonte alternativa ao GitHub.
 
   --verify-only      não baixa nada; só confere o SHA-256 dos arquivos já presentes.
 
 Destino: $GLOSA_DATA_DIR (padrão ./data). Exemplos:
 
   python scripts/download.py --source release
+  python scripts/download.py --source zenodo
   python scripts/download.py --source ans
   python scripts/download.py --source ans --verify-only
 """
@@ -33,6 +36,11 @@ SUMS = REPO / "data" / "SHA256SUMS"
 # Endereço dos assets do Release. Ajustável por variável de ambiente.
 RELEASE_URL = os.environ.get(
     "GLOSA_RELEASE_URL", "https://github.com/syneri-health/glosa-aberta/releases/download/v1.0.0"
+)
+# Registro do snapshot no Zenodo (DOI 10.5281/zenodo.24808940). Ajustável por variável de ambiente.
+ZENODO_DOI = "10.5281/zenodo.24808940"
+ZENODO_URL = os.environ.get(
+    "GLOSA_ZENODO_URL", "https://zenodo.org/records/" + ZENODO_DOI.rsplit(".", 1)[1] + "/files"
 )
 ANS_TYPES = {"ans_tiss_hospitalar", "ans_tiss_dicionario", "ans_pda057", "govbr_ficha_pda057"}
 USER_AGENT = "glosa-aberta/1.0 (+https://github.com/syneri-health/glosa-aberta)"
@@ -72,7 +80,8 @@ def ans_rows():
     return [r for r in rows if r["tipo"] in ANS_TYPES]
 
 
-def release_rows():
+def release_rows(base=None):
+    base = base or RELEASE_URL
     if not SUMS.exists():
         sys.exit(f"{SUMS} não encontrado")
     out = []
@@ -80,7 +89,7 @@ def release_rows():
         if line.strip():
             digest, name = line.split(maxsplit=1)
             name = name.lstrip("*")
-            out.append(dict(nome=name, url=f"{RELEASE_URL}/{name}", caminho_local=f"parquet/{name}", sha256=digest))
+            out.append(dict(nome=name, url=f"{base}/{name}" + ("?download=1" if "zenodo.org" in base else ""), caminho_local=f"parquet/{name}", sha256=digest))
     return out
 
 
@@ -98,12 +107,17 @@ def process(row, verify_only):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--source", choices=["ans", "release"], required=True)
+    ap.add_argument("--source", choices=["ans", "release", "zenodo"], required=True)
     ap.add_argument("--verify-only", action="store_true")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--only", help="só um tipo do manifesto (ex.: ans_pda057, ans_tiss_hospitalar)")
     a = ap.parse_args()
-    rows = ans_rows() if a.source == "ans" else release_rows()
+    if a.source == "ans":
+        rows = ans_rows()
+    elif a.source == "zenodo":
+        rows = release_rows(ZENODO_URL)
+    else:
+        rows = release_rows()
     if a.only:
         rows = [r for r in rows if r.get("tipo") == a.only]
     print(f"{len(rows)} arquivos; destino {DATA}; {'só conferência' if a.verify_only else 'download'}")
