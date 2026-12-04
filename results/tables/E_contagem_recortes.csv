@@ -1,0 +1,11 @@
+recortes,escopo,n_com_valor_nas_duas_bases,n_tiss_maior_mediana_inicial,n_tiss_menor_ou_igual_mediana_inicial,n_operadoras_pda_nos_recortes_tiss_menor_ou_igual,n_recortes_distancia_diminui_com_s1
+todos_os_recortes,escopo_painel,46,43,3,6,
+todos_os_recortes,escopo_painel_s1,46,41,5,16,31.0
+total,escopo_painel,2,2,0,0,
+total,escopo_painel_s1,2,2,0,0,2.0
+porte,escopo_painel,6,6,0,0,
+porte,escopo_painel_s1,6,6,0,0,4.0
+modalidade,escopo_painel,10,10,0,0,
+modalidade,escopo_painel_s1,10,9,1,6,9.0
+porte_x_modalidade,escopo_painel,28,25,3,6,
+porte_x_modalidade,escopo_painel_s1,28,24,4,10,16.0

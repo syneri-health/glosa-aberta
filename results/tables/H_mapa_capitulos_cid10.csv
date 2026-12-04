@@ -1,0 +1,23 @@
+capitulo,descricao,de_prefixo,ate_prefixo
+I,Algumas doenças infecciosas e parasitárias,A00,B99
+II,Neoplasias [tumores],C00,D48
+III,Doenças do sangue e dos órgãos hematopoéticos e alguns transtornos imunitários,D50,D89
+IV,"Doenças endócrinas, nutricionais e metabólicas",E00,E90
+V,Transtornos mentais e comportamentais,F00,F99
+VI,Doenças do sistema nervoso,G00,G99
+VII,Doenças do olho e anexos,H00,H59
+VIII,Doenças do ouvido e da apófise mastoide,H60,H95
+IX,Doenças do aparelho circulatório,I00,I99
+X,Doenças do aparelho respiratório,J00,J99
+XI,Doenças do aparelho digestivo,K00,K93
+XII,Doenças da pele e do tecido subcutâneo,L00,L99
+XIII,Doenças do sistema osteomuscular e do tecido conjuntivo,M00,M99
+XIV,Doenças do aparelho geniturinário,N00,N99
+XV,"Gravidez, parto e puerpério",O00,O99
+XVI,Algumas afecções originadas no período perinatal,P00,P96
+XVII,"Malformações congênitas, deformidades e anomalias cromossômicas",Q00,Q99
+XVIII,"Sintomas, sinais e achados anormais de exames clínicos e de laboratório",R00,R99
+XIX,"Lesões, envenenamento e algumas outras consequências de causas externas",S00,T98
+XX,Causas externas de morbidade e de mortalidade,V01,Y98
+XXI,Fatores que influenciam o estado de saúde e o contato com serviços de saúde,Z00,Z99
+XXII,Códigos para propósitos especiais,U00,U99

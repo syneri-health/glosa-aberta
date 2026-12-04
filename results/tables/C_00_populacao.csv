@@ -1,0 +1,15 @@
+etapa,itens,eventos,informado,pago
+DET total (itens),67815363,8004199,593659344690.62,89150717191.32
+sem evento correspondente no CONS,0,0,,
+itens de eventos R2 (fora),126540,23902,438877971431.56,435482272.53
+"itens de eventos sem R2, informado nulo (à parte)",2617600,527913,,
+"itens de eventos sem R2, informado nulo mas pago não nulo",0,0,,
+"POPULAÇÃO (sem R2, informado não nulo)",65071223,7980297,154781373259.06,88715234918.79
+  população: evento com glosa (>0),36513486,3362493,84500634593.63,55059393753.03
+  população: evento sem glosa (=0),28557737,4617804,70280738665.43,33655841165.76
+  população: glosa nula ou negativa,0,0,,
+  população: informado negativo,0,0,,
+  população: pago nulo (informado não nulo),0,0,,
+  população: pago = 0 (fora do critério 2),12477940,2377980,50282071564.16,0.00
+  população: pago < 0 (fora do critério 2),6,3,30351.26,-25266.62
+  população: pago > 0 (critério 2),52593277,6845981,104499271343.64,88715260185.41

@@ -1,0 +1,9 @@
+item,valor_ou_eventos,soma_informado,soma_glosa,soma_pago
+p99_9_continuo,588603.95,,,
+p99_9_discreto,588724.82,,,
+eventos_base_informado_positivo_apos_retirar_R2,7933865,,,
+a_informado_acima_p99_9,7934,48893985572.20,11893470830.80,3677690341.84
+b_informado_nao_positivo,46432,0.00,577394.14,1109490.63
+c_glosa_maior_informado,1838,25802985.89,33419334.94,7995111.31
+d_pago_maior_2x_informado,21453,331025660.73,12398448.98,966966796.23
+qualquer_regra,77499,49220896197.70,11938580615.17,4569927394.16

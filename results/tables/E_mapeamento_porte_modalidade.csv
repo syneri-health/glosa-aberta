@@ -1,0 +1,11 @@
+dimensao,rotulo_pda,chave_tiss,encontrado_nas_duas_bases,n_operadoras_pda_2025,n_eventos_tiss_2025
+porte,Grande,GRANDE,True,100.0,6347750.0
+porte,Médio,MÉDIO,True,215.0,1168800.0
+porte,Não Informado,,False,9.0,
+porte,Pequeno,PEQUENO,True,339.0,452847.0
+porte,,SEM BENEFICIÁRIOS,False,,34802.0
+modalidade,Autogestão,Autogestão,True,134.0,1010144.0
+modalidade,Cooperativa Médica,Cooperativa Médica,True,257.0,2693188.0
+modalidade,Filantropia,Filantropia,True,33.0,157530.0
+modalidade,Medicina De Grupo,Medicina De Grupo,True,217.0,2942088.0
+modalidade,Seguradora Especializada Em Saúde,Seguradora Especializada Em Saúde,True,7.0,1201249.0

@@ -1,0 +1,98 @@
+curva,cenario_comparado,tabela,codigo,rotulo,posto_principal,posto_sem_trat,valor_principal,valor_sem_trat,status
+c1_com,sem_trat_sem63,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,,25957880428.53,,SAI do top10
+c1_com,sem_trat_sem63,63,029,MATERIAIS E OPME,2.0,,12640938456.85,,SAI do top10
+c1_com,sem_trat_sem63,00,TABELA PROPRIA,,3.0,,6529458797.44,,SAI do top10
+c1_com,sem_trat_sem63,63,030,MEDICAMENTOS,4.0,,6452120517.92,,SAI do top10
+c1_com,sem_trat_sem63,98,64618366,,5.0,,1467323981.32,,SAI do top10
+c1_com,sem_trat_sem63,22,10102019,Visita hospitalar (paciente internado),6.0,1.0,1032462074.87,1029919173.48,permanece no top10
+c1_com,sem_trat_sem63,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),7.0,2.0,731167420.9,729290602.26,permanece no top10
+c1_com,sem_trat_sem63,98,64150330,,8.0,,634099924.36,,SAI do top10
+c1_com,sem_trat_sem63,22,31309054,Cesariana,9.0,3.0,361211857.97,360687919.33,permanece no top10
+c1_com,sem_trat_sem63,98,84561866,,10.0,,265700211.66,,SAI do top10
+c1_com,sem_trat_sem63,22,31102360,Ureterorrenolitotripsia flexível a laser unilateral,,4.0,,196860287.91,ENTRA no top10
+c1_com,sem_trat_sem63,22,31403034,Denervação percutânea de faceta articular - por segmento,,5.0,,190875242.51,ENTRA no top10
+c1_com,sem_trat_sem63,22,10104011,Atendimento do intensivista diarista (por dia e por paciente),,6.0,,137836700.43,ENTRA no top10
+c1_com,sem_trat_sem63,22,31005497,Colecistectomia sem colangiografia por videolaparoscopia,,7.0,,136555761.72,ENTRA no top10
+c1_com,sem_trat_sem63,22,30101522,"Extensos ferimentos, cicatrizes ou tumores - excisão e retalhos cutâneos da região",,8.0,,133810297.81,ENTRA no top10
+c1_com,sem_trat_sem63,22,31002390,Gastroplastia para obesidade mórbida por videolaparoscopia,,9.0,,128230896.99,ENTRA no top10
+c1_com,sem_trat_sem63,22,40813363,Coluna vertebral: infiltração foraminal ou facetária ou articular,,10.0,,123608724.61,ENTRA no top10
+c1_sem,sem_trat_sem63,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,,14910025288.23,,SAI do top10
+c1_sem,sem_trat_sem63,63,029,MATERIAIS E OPME,2.0,,4347709109.89,,SAI do top10
+c1_sem,sem_trat_sem63,00,TABELA PROPRIA,,3.0,,4241605726.27,,SAI do top10
+c1_sem,sem_trat_sem63,63,030,MEDICAMENTOS,4.0,,3114281406.87,,SAI do top10
+c1_sem,sem_trat_sem63,98,84451823,,5.0,,1041749277.4,,SAI do top10
+c1_sem,sem_trat_sem63,98,84431520,,6.0,,909569905.33,,SAI do top10
+c1_sem,sem_trat_sem63,98,31002390,,7.0,,762310859.54,,SAI do top10
+c1_sem,sem_trat_sem63,98,64618366,,8.0,,755831530.46,,SAI do top10
+c1_sem,sem_trat_sem63,98,84431377,,9.0,,637486042.11,,SAI do top10
+c1_sem,sem_trat_sem63,98,84431300,,10.0,,632650496.76,,SAI do top10
+c1_sem,sem_trat_sem63,22,10102019,Visita hospitalar (paciente internado),,1.0,,576813602.89,ENTRA no top10
+c1_sem,sem_trat_sem63,22,31309054,Cesariana,,2.0,,402783404.95,ENTRA no top10
+c1_sem,sem_trat_sem63,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),,3.0,,266528359.09,ENTRA no top10
+c1_sem,sem_trat_sem63,22,30306027,Facectomia com lente intra-ocular com facoemulsificação,,4.0,,166339133.28,ENTRA no top10
+c1_sem,sem_trat_sem63,22,31002390,Gastroplastia para obesidade mórbida por videolaparoscopia,,5.0,,147124299.81,ENTRA no top10
+c1_sem,sem_trat_sem63,22,31005497,Colecistectomia sem colangiografia por videolaparoscopia,,6.0,,146924739.91,ENTRA no top10
+c1_sem,sem_trat_sem63,22,31102360,Ureterorrenolitotripsia flexível a laser unilateral,,7.0,,129915905.38,ENTRA no top10
+c1_sem,sem_trat_sem63,22,30907136,Varizes - tratamento cirúrgico de dois membros,,8.0,,128311980.88,ENTRA no top10
+c1_sem,sem_trat_sem63,22,10104011,Atendimento do intensivista diarista (por dia e por paciente),,9.0,,105437676.4,ENTRA no top10
+c1_sem,sem_trat_sem63,22,31309127,Parto (via vaginal),,10.0,,85781174.03,ENTRA no top10
+c2_pos,sem_trat_sem63,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,,9366868141.73,,SAI do top10
+c2_pos,sem_trat_sem63,63,029,MATERIAIS E OPME,2.0,,2640343976.7,,SAI do top10
+c2_pos,sem_trat_sem63,00,TABELA PROPRIA,,3.0,,1360544558.89,,SAI do top10
+c2_pos,sem_trat_sem63,63,030,MEDICAMENTOS,4.0,,1277128432.37,,SAI do top10
+c2_pos,sem_trat_sem63,22,10102019,Visita hospitalar (paciente internado),5.0,1.0,292460271.97,291987079.1,permanece no top10
+c2_pos,sem_trat_sem63,98,64618366,,6.0,,169415300.42,,SAI do top10
+c2_pos,sem_trat_sem63,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),7.0,2.0,110135144.31,110015592.21,permanece no top10
+c2_pos,sem_trat_sem63,22,31309054,Cesariana,8.0,3.0,84186692.19,84173854.63,permanece no top10
+c2_pos,sem_trat_sem63,98,64150330,,9.0,,64457391.92,,SAI do top10
+c2_pos,sem_trat_sem63,22,31403034,Denervação percutânea de faceta articular - por segmento,10.0,4.0,61928616.58,61918066.05,permanece no top10
+c2_pos,sem_trat_sem63,22,30101522,"Extensos ferimentos, cicatrizes ou tumores - excisão e retalhos cutâneos da região",,5.0,,60052249.05,ENTRA no top10
+c2_pos,sem_trat_sem63,22,31102360,Ureterorrenolitotripsia flexível a laser unilateral,,6.0,,31025404.03,ENTRA no top10
+c2_pos,sem_trat_sem63,22,30208017,Artroplastia para luxação recidivante da articulação têmporo-mandibular,,7.0,,26944213.57,ENTRA no top10
+c2_pos,sem_trat_sem63,22,40813363,Coluna vertebral: infiltração foraminal ou facetária ou articular,,8.0,,26109307.04,ENTRA no top10
+c2_pos,sem_trat_sem63,22,30306027,Facectomia com lente intra-ocular com facoemulsificação,,9.0,,25020126.16,ENTRA no top10
+c2_pos,sem_trat_sem63,22,30732026,Enxerto ósseo,,10.0,,23790846.66,ENTRA no top10
+c1_com,sem_tratamento,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,1.0,25957880428.53,25876346692.33,permanece no top10
+c1_com,sem_tratamento,63,029,MATERIAIS E OPME,2.0,2.0,12640938456.85,12626551691.46,permanece no top10
+c1_com,sem_tratamento,00,TABELA PROPRIA,,3.0,,6529458797.44,,SAI do top10
+c1_com,sem_tratamento,63,030,MEDICAMENTOS,4.0,3.0,6452120517.92,6442481095.59,permanece no top10
+c1_com,sem_tratamento,98,64618366,,5.0,,1467323981.32,,SAI do top10
+c1_com,sem_tratamento,22,10102019,Visita hospitalar (paciente internado),6.0,4.0,1032462074.87,1029919173.48,permanece no top10
+c1_com,sem_tratamento,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),7.0,5.0,731167420.9,729290602.26,permanece no top10
+c1_com,sem_tratamento,98,64150330,,8.0,,634099924.36,,SAI do top10
+c1_com,sem_tratamento,22,31309054,Cesariana,9.0,6.0,361211857.97,360687919.33,permanece no top10
+c1_com,sem_tratamento,98,84561866,,10.0,,265700211.66,,SAI do top10
+c1_com,sem_tratamento,63,009,MEDICINA LABORATORIAL,,7.0,,236947022.49,ENTRA no top10
+c1_com,sem_tratamento,22,31102360,Ureterorrenolitotripsia flexível a laser unilateral,,8.0,,196860287.91,ENTRA no top10
+c1_com,sem_tratamento,22,31403034,Denervação percutânea de faceta articular - por segmento,,9.0,,190875242.51,ENTRA no top10
+c1_com,sem_tratamento,22,10104011,Atendimento do intensivista diarista (por dia e por paciente),,10.0,,137836700.43,ENTRA no top10
+c1_sem,sem_tratamento,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,1.0,14910025288.23,14859762696.22,permanece no top10
+c1_sem,sem_tratamento,63,029,MATERIAIS E OPME,2.0,2.0,4347709109.89,4343843308.96,permanece no top10
+c1_sem,sem_tratamento,00,TABELA PROPRIA,,3.0,,4241605726.27,,SAI do top10
+c1_sem,sem_tratamento,63,030,MEDICAMENTOS,4.0,3.0,3114281406.87,3111146712.2,permanece no top10
+c1_sem,sem_tratamento,98,84451823,,5.0,,1041749277.4,,SAI do top10
+c1_sem,sem_tratamento,98,84431520,,6.0,,909569905.33,,SAI do top10
+c1_sem,sem_tratamento,98,31002390,,7.0,,762310859.54,,SAI do top10
+c1_sem,sem_tratamento,98,64618366,,8.0,,755831530.46,,SAI do top10
+c1_sem,sem_tratamento,98,84431377,,9.0,,637486042.11,,SAI do top10
+c1_sem,sem_tratamento,98,84431300,,10.0,,632650496.76,,SAI do top10
+c1_sem,sem_tratamento,22,10102019,Visita hospitalar (paciente internado),,4.0,,576813602.89,ENTRA no top10
+c1_sem,sem_tratamento,22,31309054,Cesariana,,5.0,,402783404.95,ENTRA no top10
+c1_sem,sem_tratamento,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),,6.0,,266528359.09,ENTRA no top10
+c1_sem,sem_tratamento,22,30306027,Facectomia com lente intra-ocular com facoemulsificação,,7.0,,166339133.28,ENTRA no top10
+c1_sem,sem_tratamento,22,31002390,Gastroplastia para obesidade mórbida por videolaparoscopia,,8.0,,147124299.81,ENTRA no top10
+c1_sem,sem_tratamento,22,31005497,Colecistectomia sem colangiografia por videolaparoscopia,,9.0,,146924739.91,ENTRA no top10
+c1_sem,sem_tratamento,63,013,OUTROS EXAMES E PROCEDIMENTOS,,10.0,,145087351.6,ENTRA no top10
+c2_pos,sem_tratamento,63,031,"DIÁRIAS, TAXAS E GASES MEDICINAIS",1.0,1.0,9366868141.73,9366214395.59,permanece no top10
+c2_pos,sem_tratamento,63,029,MATERIAIS E OPME,2.0,2.0,2640343976.7,2640214282.56,permanece no top10
+c2_pos,sem_tratamento,00,TABELA PROPRIA,,3.0,,1360544558.89,,SAI do top10
+c2_pos,sem_tratamento,63,030,MEDICAMENTOS,4.0,3.0,1277128432.37,1276711320.15,permanece no top10
+c2_pos,sem_tratamento,22,10102019,Visita hospitalar (paciente internado),5.0,4.0,292460271.97,291987079.1,permanece no top10
+c2_pos,sem_tratamento,98,64618366,,6.0,,169415300.42,,SAI do top10
+c2_pos,sem_tratamento,22,10104020,Atendimento médico do intensivista em UTI geral ou pediátrica (plantão de 12 horas - por paciente),7.0,5.0,110135144.31,110015592.21,permanece no top10
+c2_pos,sem_tratamento,22,31309054,Cesariana,8.0,6.0,84186692.19,84173854.63,permanece no top10
+c2_pos,sem_tratamento,98,64150330,,9.0,,64457391.92,,SAI do top10
+c2_pos,sem_tratamento,22,31403034,Denervação percutânea de faceta articular - por segmento,10.0,7.0,61928616.58,61918066.05,permanece no top10
+c2_pos,sem_tratamento,22,30101522,"Extensos ferimentos, cicatrizes ou tumores - excisão e retalhos cutâneos da região",,8.0,,60052249.05,ENTRA no top10
+c2_pos,sem_tratamento,63,004,DIAGNÓSTICO POR IMAGEM - RX,,9.0,,31676704.53,ENTRA no top10
+c2_pos,sem_tratamento,63,009,MEDICINA LABORATORIAL,,10.0,,31317668.75,ENTRA no top10

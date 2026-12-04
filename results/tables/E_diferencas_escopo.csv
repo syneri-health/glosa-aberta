@@ -1,0 +1,14 @@
+tema,PDA_057,TISS_aberto,situacao
+reembolso (guias origem 4),PDA exclui,TISS aberto não tem campo de origem da guia; não é possível excluir,não reproduzível
+valor preestabelecido,PDA exclui,TISS: LG_VALOR_PREESTABELECIDO=1 excluído no escopo painel,reproduzido
+fornecimento direto de itens,PDA exclui,"TISS tem VL_ITEM_PAGO_FORNECEDOR no DET, mas o evento não é separado; não excluído",não reproduzível no evento
+"rede própria de mesmo CNPJ (pago zero, informado por rateio)",PDA exclui,não observável no TISS aberto (sem CNPJ); a maioria dos eventos com pago=0 e glosa=0 não é fechada (exceto 47.805 com informado <= R$ 1; A_cascata_total.csv) e sai do escopo painel por esse critério,parcial (via fechado)
+operadora intermediária,PDA exclui,não observável,não reproduzível
+guia fechada (pago+glosa >= informado-1),PDA usa na glosa inicial/final,TISS: critério aplicado ao EVENTO (não à guia),reproduzido no evento
+tipo de atendimento,"PDA: ficha não restringe a hospitalar (inclui ambulatorial: consulta, SP/SADT etc.) — inferência pela ausência de filtro",TISS hospitalar: só eventos de internação,difere
+unidade de análise,"PDA: guia, publicado por operadora × semestre (%)","TISS: evento de internação, que pode reunir várias guias",difere
+agregação,PDA: mediana/média simples entre operadoras (cada operadora pesa igual),TISS: taxa ponderada em valor (operadora grande pesa mais); sem identificação de operadora,difere
+glosa inicial × final,PDA publica as duas,VL_EVENTO_GLOSA: dicionário não diz se é inicial ou final; comparado com as duas,indeterminado
+período,"PDA: semestre (CD_PERIODO); a ficha diz apenas ""no período"" e não define a data de referência da glosa inicial/final",TISS: ANO_MES_EVENTO (mês de ocorrência),difere
+cobertura,PDA: operadoras com valor válido,TISS aberto: depende do envio das operadoras; completude não observável,não comparável
+erro de escala R2,n/a,eventos R2 fora do escopo; concentração em Seguradora/Grande e set–nov/2025 (ver E_tiss_r2_contexto.csv),ver arquivo
