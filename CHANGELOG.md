@@ -11,3 +11,4 @@ Primeira versão pública.
 - Snapshot dos parquets convertidos no GitHub Release v1.0.0 (`data/SHA256SUMS`) e `scripts/download.py` com as duas fontes (ANS ou snapshot).
 - `expected/numbers.json` com 33 números principais e `scripts/check_numbers.py`, que confere tabela, recálculo à parte e texto.
 - Testes rápidos com dados sintéticos e CI com ruff e pytest.
+- Estatísticas do PDA 057 suprimidas nos recortes com menos de 3 operadoras (`docs/limites.md`, item 31a).

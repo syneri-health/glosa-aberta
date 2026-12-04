@@ -74,6 +74,20 @@ pdf = c.sql("select * from pda").df()
 pdf['porte']=pdf.porte_pda.map(lambda p: MP.get(p, 'NÃO INFORMADO (PDA; sem equivalente no TISS)'))
 pdf['modalidade_t']=pdf.modalidade.map(mod_map)
 c.register('pdf', pdf)
+# Regra de publicação: recortes do PDA 057 com 1 ou 2 operadoras têm as estatísticas suprimidas nas tabelas gravadas
+# (com uma operadora, a "mediana" é o valor dela). Os cálculos internos (E_contagem_recortes.csv) usam os valores completos.
+MIN_OPERADORAS = 3
+PDA_STATS = ['mediana_inicial','media_simples_inicial','p25_inicial','p75_inicial','min_inicial','max_inicial',
+             'mediana_final','media_simples_final','p25_final','p75_final','min_final','max_final']
+def suprime(df, grupos):
+    """grupos: lista de (coluna_n, colunas_a_suprimir). Esvazia as colunas quando 0 < n < MIN_OPERADORAS."""
+    df = df.copy(); flag = pd.Series(False, index=df.index)
+    for ncol, cols in grupos:
+        m = df[ncol].notna() & (df[ncol] > 0) & (df[ncol] < MIN_OPERADORAS)
+        df.loc[m, [c for c in cols if c in df.columns]] = None
+        flag |= m
+    df['suprimido_n_menor_3'] = flag.astype(int)
+    return df
 # estatísticas PDA
 def st(col):
     return f"""count(*) FILTER (WHERE {col} IS NOT NULL) n_validas_{col}, count(*) FILTER (WHERE {col} IS NULL) n_invalidas_{col},
@@ -84,7 +98,7 @@ for rn,pk,mk in [('total',"'todos'","'todos'"),('porte','porte',"'todos'"),('mod
       {"min(ini) min_ini, max(ini) max_ini, min(fin) min_fin, max(fin) max_fin" if rn=='total' else "NULL::double min_ini, NULL::double max_ini, NULL::double min_fin, NULL::double max_fin"} from pdf group by all""")
 est = c.sql(" union all ".join(parts)+" order by 1,2,3,4").df()
 est = est.rename(columns=lambda x: x.replace('_ini','_inicial').replace('_fin','_final') if x[:3] in ('n_v','n_i','med','med','p25','p75','min','max') or x.startswith('media') else x)
-est.to_csv(T+'E_pda057_estatisticas.csv', index=False)
+suprime(est, [('n_registros_operadora', PDA_STATS)]).to_csv(T+'E_pda057_estatisticas.csv', index=False)
 # salto
 a = est[est.recorte.isin(['porte_x_modalidade','modalidade','total','porte'])]
 s1_ = a[a.periodo=='2025-01'].drop(columns='periodo'); s2_ = a[a.periodo=='2025-02'].drop(columns='periodo')
@@ -93,7 +107,8 @@ cols=['n_registros_operadora','mediana_inicial','media_simples_inicial','mediana
 sal = s1_[key+cols].merge(s2_[key+cols], on=key, how='outer', suffixes=('_2025_01','_2025_02'))
 for k in ['mediana_inicial','media_simples_inicial','mediana_final','media_simples_final']:
     sal['delta_pp_'+k]=sal[k+'_2025_02']-sal[k+'_2025_01']
-sal.sort_values(key).to_csv(T+'E_salto_2025_02_pda.csv', index=False)
+DELTAS = [c for c in sal.columns if c.startswith('delta_pp_')]
+suprime(sal, [(f'n_registros_operadora_{p}', [f'{k}_{p}' for k in cols[1:]]+DELTAS) for p in ('2025_01','2025_02')]).sort_values(key).to_csv(T+'E_salto_2025_02_pda.csv', index=False)
 # TISS
 c.sql("""create table t as select c.PORTE porte, c.NM_MODALIDADE modalidade, (c.ANO_MES_EVENTO<='2025-06') s1,
  c.VL_EVENTO_INFORMADO inf, c.VL_EVENTO_GLOSA glosa, c.LG_VALOR_PREESTABELECIDO pre, coalesce(f.evento_escala,false) r2, f.fechado
@@ -123,7 +138,7 @@ cmp_['dif_pp_escopo_painel_s1_menos_mediana_final']=cmp_.tiss_taxa_glosa_valor_e
 cmp_['dif_pp_escopo_painel_s1_menos_media_inicial']=cmp_.tiss_taxa_glosa_valor_escopo_painel_s1-cmp_.media_simples_inicial
 cmp_['dif_pp_escopo_painel_s1_menos_media_final']=cmp_.tiss_taxa_glosa_valor_escopo_painel_s1-cmp_.media_simples_final
 cmp_ = cmp_[['periodo','recorte','porte','modalidade']+[x for x in cmp_.columns if x not in ('periodo','recorte','porte','modalidade')]]
-cmp_.sort_values(['periodo','recorte','porte','modalidade']).to_csv(T+'E_comparacao.csv', index=False)
+suprime(cmp_, [('n_registros_operadora', PDA_STATS+[x for x in cmp_.columns if x.startswith('dif_pp_')])]).sort_values(['periodo','recorte','porte','modalidade']).to_csv(T+'E_comparacao.csv', index=False)
 # R2 contexto
 c.sql(f"""copy (select case when s1 then '2025-01' else '2025-02' end semestre_periodo_pda, porte, modalidade, count(*) eventos_bruto, count(*) filter(where r2) eventos_r2,
  sum(inf) informado_bruto, sum(inf) filter(where r2) informado_r2, sum(glosa) glosa_bruta, sum(glosa) filter(where r2) glosa_r2,
