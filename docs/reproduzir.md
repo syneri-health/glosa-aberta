@@ -28,7 +28,7 @@ FROM (
 );
 ```
 
-O resultado são 8.004.199 internações e taxas de 77,1% (bruto), 12,4% (sem as internações em escala inválida) e 6,9% (com o corte de R$ 1 mi). Com os arquivos já baixados (`make download-release`), troque as URLs por `data/parquet/det.parquet` e `data/parquet/cons.parquet`.
+O resultado são 8.004.199 internações e taxas de 77,1% (bruto), 12,4% (sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago) e 6,9% (com o corte de R$ 1 mi). Com os arquivos já baixados (`make download-release`), troque as URLs por `data/parquet/det.parquet` e `data/parquet/cons.parquet`.
 
 ## Como reproduzir
 

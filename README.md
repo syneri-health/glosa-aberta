@@ -11,7 +11,7 @@
 
 [English version](README.en.md) · [Site de documentação](https://syneri-health.github.io/glosa-aberta/) · Leia o artigo que acompanha o estudo: LINK_DO_ARTIGO
 
-![Gráfico de barras: a taxa de glosa em valor é 77,1% no dado bruto, 12,4% sem as 23.902 internações com valor cobrado cerca de mil vezes o pago, 6,9% sem também as internações de R$ 1 milhão ou mais, e de 6,6% a 7,2% com cortes entre R$ 250 mil e R$ 5 milhões](results/figures/destaque_taxa-depende-do-tratamento.png)
+![Gráfico de barras: a taxa de glosa em valor é 77,1% no dado bruto, 12,4% sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago, 6,9% sem também as internações de R$ 1 milhão ou mais, e de 6,6% a 7,2% com cortes entre R$ 250 mil e R$ 5 milhões](results/figures/destaque_taxa-depende-do-tratamento.png)
 
 *A taxa de glosa depende de como se trata o dado. Glosa dividida pelo valor cobrado, internações de 2025 no TISS aberto. A faixa de 6,6% a 7,2% mostra sensibilidade ao corte, não a taxa verdadeira. Fonte: ANS, dados abertos do TISS hospitalar, arquivos de 09/11/2026; 8.004.199 internações com eventos de janeiro a dezembro de 2025. Cortes definidos depois de ver os dados. Cobertura do TISS incompleta, não é estimativa nacional.*
 
@@ -34,7 +34,7 @@ Um executivo hospitalar pediu cinco coisas sobre glosa. Queria o volume e o tick
 ## Achados em 30 segundos
 
 1. **No dado bruto, a taxa de glosa em valor é 77,1%.** É um achado de qualidade do dado, não uma taxa.
-2. **23.902 internações (0,3%) têm item com valor informado cerca de mil vezes o pago.** Elas somam R$ 438,4 bi dos R$ 457,6 bi de glosa. Foram separadas, não corrigidas.
+2. **23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago.** Elas somam R$ 438,4 bi dos R$ 457,6 bi de glosa. Foram separadas, não corrigidas.
 3. **Sem elas, 12,4%. Com cortes de valor extremo entre R$ 250 mil e R$ 5 mi, de 6,6% a 7,2%.** A faixa mostra sensibilidade ao corte, não a taxa verdadeira. Dentro dos 12,4%, 59,0% da glosa vem de 564 internações de R$ 1 mi ou mais com glosa de 99% ou mais. O perfil delas é compatível com o mesmo erro de escala, mas isso é inferência, não está provado.
 4. **42,1% das internações têm alguma glosa.** Nas glosadas, a mediana da glosa é 4,7% do valor informado. 27,3% delas perdem menos de 1% e somam 0,3% do valor glosado.
 5. **A mediana do valor informado é R$ 8.620 nas pagas com glosa e R$ 4.396 nas pagas sem glosa.** É descrição, não causa. Não dá para dizer que a conta é glosada por ser maior.
@@ -44,13 +44,13 @@ Um executivo hospitalar pediu cinco coisas sobre glosa. Queria o volume e o tick
 
 ![Taxa de glosa em valor em cinco tratamentos do dado](results/figures/f1_qualidade_escala.png)
 
-*Figura 1 (detalhe por tratamento do dado). Sem os valores extremos, a taxa de glosa em valor fica entre 6,6% e 7,2%; com eles, chega a 12,4% (e 77,1% no dado bruto). Barras: bruto, escopo painel, principal (sem as 23.902 internações com erro de escala), S1 (corte em R$ 1 mi) e a faixa de cortes de R$ 250 mil a R$ 5 mi. Fonte: ANS, dados abertos TISS hospitalar, republicação de 09/11/2026. Legendas completas em [`docs/legendas-figuras.md`](docs/legendas-figuras.md).*
+*Figura 1 (detalhe por tratamento do dado). Sem os valores extremos, a taxa de glosa em valor fica entre 6,6% e 7,2%; com eles, chega a 12,4% (e 77,1% no dado bruto). Barras: bruto, escopo painel, principal (sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago), S1 (corte em R$ 1 mi) e a faixa de cortes de R$ 250 mil a R$ 5 mi. Fonte: ANS, dados abertos TISS hospitalar, republicação de 09/11/2026. Legendas completas em [`docs/legendas-figuras.md`](docs/legendas-figuras.md).*
 
 ## O que a ANS diz sobre esses dados
 
 - No fórum do conjunto "Procedimentos Hospitalares por UF" no dados.gov.br, em 05/08/2026, a ANS declarou inconsistências em parte das informações financeiras de 2025 enviadas por algumas operadoras, como os valores atípicos em `VL_ITEM_EVENTO_INFORMADO`, e sugeriu filtrar valores fora do padrão. Essa resposta se refere à liberação de 18/06/2026, não à de 09/11/2026 usada aqui. O padrão relatado coincide com o medido (inferência).
 - Na ficha técnica do Painel de Indicadores de Glosa (PDA 057), a ANS declara que não recebe o motivo da glosa.
-- Pedido pela Lei de Acesso à Informação à ANS: protocolo 25072.075565/2026-75, registrado em 18/11/2026, prazo de resposta em 08/12/2026. **Em andamento.** Pede tabulações por origem da guia, por grupo de procedimentos e por tipo de estabelecimento, o fundamento para não identificar operadoras no TISS aberto e a confirmação de que a ANS não recebe o motivo da glosa.
+- Pedido pela Lei de Acesso à Informação à ANS: protocolo 25072.075565/2026-75, registrado em 18/11/2026: **em andamento em 04/12/2026, prazo de resposta da ANS em 08/12/2026.** Pede tabulações por origem da guia, por grupo de procedimentos e por tipo de estabelecimento, o fundamento para não identificar operadoras no TISS aberto e a confirmação de que a ANS não recebe o motivo da glosa.
 
 ## Consulta rápida
 
@@ -80,7 +80,7 @@ FROM (
 );
 ```
 
-O resultado são 8.004.199 internações e taxas de 77,1% (bruto), 12,4% (sem as internações em escala inválida) e 6,9% (com o corte de R$ 1 mi). Com os arquivos já baixados (`make download-release`), troque as URLs por `data/parquet/det.parquet` e `data/parquet/cons.parquet`.
+O resultado são 8.004.199 internações e taxas de 77,1% (bruto), 12,4% (sem as 23.902 internações (0,3%) com algum item cobrado cerca de mil vezes o valor pago) e 6,9% (com o corte de R$ 1 mi). Com os arquivos já baixados (`make download-release`), troque as URLs por `data/parquet/det.parquet` e `data/parquet/cons.parquet`.
 
 ## Como reproduzir
 

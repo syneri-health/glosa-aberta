@@ -28,7 +28,7 @@ FROM (
 );
 ```
 
-The result is 8,004,199 stays and rates of 77.1% (raw), 12.4% (without the stays at an invalid scale) and 6.9% (with the R$ 1 million cut). With the files already downloaded (`make download-release`), replace the URLs with `data/parquet/det.parquet` and `data/parquet/cons.parquet`.
+The result is 8,004,199 stays and rates of 77.1% (raw), 12.4% (without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount) and 6.9% (with the R$ 1 million cut). With the files already downloaded (`make download-release`), replace the URLs with `data/parquet/det.parquet` and `data/parquet/cons.parquet`.
 
 ## How to reproduce
 

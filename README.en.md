@@ -11,7 +11,7 @@
 
 [Versão em português](README.md) (the Portuguese version prevails if the two differ) · [Documentation site](https://syneri-health.github.io/glosa-aberta/en/) · Read the article that accompanies the study: LINK_DO_ARTIGO
 
-![Bar chart (in Portuguese): the denial rate by value is 77.1% in the raw data, 12.4% without the 23,902 stays billed at about one thousand times the paid amount, 6.9% also without stays of R$ 1 million or more, and 6.6% to 7.2% with cuts between R$ 250 thousand and R$ 5 million](results/figures/destaque_taxa-depende-do-tratamento.png)
+![Bar chart (in Portuguese): the denial rate by value is 77.1% in the raw data, 12.4% without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount, 6.9% also without stays of R$ 1 million or more, and 6.6% to 7.2% with cuts between R$ 250 thousand and R$ 5 million](results/figures/destaque_taxa-depende-do-tratamento.png)
 
 *The denial rate depends on how the data is treated. Denied amount divided by billed amount, 2025 hospital stays in the open TISS data. The 6.6% to 7.2% range shows sensitivity to the cut, not the true rate. Source: ANS, open TISS hospital data, files of 09/11/2026; 8,004,199 hospital stays with events from January to December 2025. Cuts defined after looking at the data. TISS coverage is incomplete; not a national estimate.*
 
@@ -34,7 +34,7 @@ A hospital executive asked for five things about claim denials. The volume and t
 ## Findings in 30 seconds
 
 1. **In the raw data, the denial rate by value is 77.1%.** This is a data quality finding, not a rate.
-2. **23,902 hospital stays (0.3%) have an item whose billed amount is about one thousand times the paid amount.** They account for R$ 438.4 billion of the R$ 457.6 billion denied. They were set aside, not corrected.
+2. **23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount.** They account for R$ 438.4 billion of the R$ 457.6 billion denied. They were set aside, not corrected.
 3. **Without them, 12.4%. With extreme-value cuts between R$ 250 thousand and R$ 5 million, 6.6% to 7.2%.** The range shows sensitivity to the cut, not the true rate. Within the 12.4%, 59.0% of the denied amount comes from 564 stays of R$ 1 million or more with denials of 99% or more. Their profile is compatible with the same scale error, but that is an inference, not proven.
 4. **42.1% of hospital stays have some denial.** Among them, the median denial is 4.7% of the billed amount. 27.3% of them lose less than 1% and add up to 0.3% of the denied amount.
 5. **The median billed amount is R$ 8,620 for stays paid with denial and R$ 4,396 for stays paid without denial.** This is a description, not a cause. It does not show that a claim is denied because it is larger.
@@ -44,13 +44,13 @@ A hospital executive asked for five things about claim denials. The volume and t
 
 ![Denial rate by value under five treatments of the data](results/figures/f1_qualidade_escala.png)
 
-*Figure 1 (detail by data treatment; labels in Portuguese). Without extreme values, the denial rate by value lies between 6.6% and 7.2%; with them, it reaches 12.4% (and 77.1% in the raw data). Bars: raw, panel scope, main population (without the 23,902 stays with a scale error), S1 (cut at R$ 1 million) and the range of cuts from R$ 250 thousand to R$ 5 million. Source: ANS, open TISS hospital data, republished on 09/11/2026. Full captions in [`docs/figure-captions.md`](docs/figure-captions.md).*
+*Figure 1 (detail by data treatment; labels in Portuguese). Without extreme values, the denial rate by value lies between 6.6% and 7.2%; with them, it reaches 12.4% (and 77.1% in the raw data). Bars: raw, panel scope, main population (without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount), S1 (cut at R$ 1 million) and the range of cuts from R$ 250 thousand to R$ 5 million. Source: ANS, open TISS hospital data, republished on 09/11/2026. Full captions in [`docs/figure-captions.md`](docs/figure-captions.md).*
 
 ## What ANS says about this data
 
 - In the forum of the "Procedimentos Hospitalares por UF" dataset on dados.gov.br, on 05/08/2026, ANS stated that part of the 2025 financial information sent by some operators is inconsistent, such as atypical values in `VL_ITEM_EVENTO_INFORMADO`, and suggested filtering out-of-pattern values. That answer refers to the 18/06/2026 release, not to the 09/11/2026 release used here. The reported pattern matches what was measured (inference).
 - In the technical sheet of the Claim Denial Indicators Panel (PDA 057), ANS states that it does not receive the reason for denials.
-- Freedom of Information (LAI) request to ANS: protocol 25072.075565/2026-75, filed on 18/11/2026, answer due by 08/12/2026. **In progress.** It asks for tabulations by claim origin, by procedure group and by establishment type, the legal basis for not identifying operators in the open TISS data, and confirmation that ANS does not receive the denial reason.
+- Freedom of Information (LAI) request to ANS: protocol 25072.075565/2026-75, filed on 18/11/2026: **in progress as of 04/12/2026, ANS answer due by 08/12/2026.** It asks for tabulations by claim origin, by procedure group and by establishment type, the legal basis for not identifying operators in the open TISS data, and confirmation that ANS does not receive the denial reason.
 
 ## Quick query
 
@@ -80,7 +80,7 @@ FROM (
 );
 ```
 
-The result is 8,004,199 stays and rates of 77.1% (raw), 12.4% (without the stays at an invalid scale) and 6.9% (with the R$ 1 million cut). With the files already downloaded (`make download-release`), replace the URLs with `data/parquet/det.parquet` and `data/parquet/cons.parquet`.
+The result is 8,004,199 stays and rates of 77.1% (raw), 12.4% (without the 23,902 hospital stays (0.3%) with some item billed at about one thousand times the paid amount) and 6.9% (with the R$ 1 million cut). With the files already downloaded (`make download-release`), replace the URLs with `data/parquet/det.parquet` and `data/parquet/cons.parquet`.
 
 ## How to reproduce
 
