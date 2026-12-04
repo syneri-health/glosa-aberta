@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Se usar este estudo, cite-o assim. / If you use this study, please cite it as below."
+title: "glosa-aberta: an open, reproducible look at claim denials in Brazil's public TISS hospital data"
+type: software
+authors:
+  - family-names: "César"
+    given-names: "Leandro"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: MIT
+keywords:
+  - glosa
+  - claim denials
+  - TISS
+  - ANS
+  - health insurance
+  - hospital billing
+  - open data
+  - reproducibility
+abstract: >-
+  Descriptive, reproducible study of claim denials (glosa) in 8,004,199 hospital
+  stays from the open TISS data of ANS (Brazil), events from January to December
+  2025, files republished on 09/11/2026. Includes code, derived tables, figures,
+  the full report, a separate recalculation of the headline numbers and an
+  adversarial reading.
+references:
+  - type: data
+    title: "Dados abertos do Padrão TISS: Procedimentos Hospitalares por UF"
+    authors:
+      - name: "Agência Nacional de Saúde Suplementar (ANS)"
+    url: "https://dados.gov.br/dados/conjuntos-dados/procedimentos-hospitalares-por-uf"
+    date-accessed: "2026-11-18"

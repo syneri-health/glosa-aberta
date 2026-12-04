@@ -1,0 +1,24 @@
+[project]
+name = "glosa-aberta"
+version = "1.0.0"
+description = "An open, reproducible look at claim denials in Brazil's public TISS hospital data"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Leandro César" }]
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 200
+target-version = "py312"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+# Erros de sintaxe e de nome (pyflakes). O estilo denso dos scripts de análise foi mantido como
+# no estudo original para que o código publicado seja o mesmo que gerou as tabelas.
+select = ["E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"analysis/30_figuras.py" = ["F841"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

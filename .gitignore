@@ -1,0 +1,20 @@
+# dados ficam fora do git (snapshot no GitHub Release v1.0.0)
+data/*
+!data/README.md
+!data/SHA256SUMS
+*.parquet
+*.zip
+*.duckdb
+_tmp/
+_tmp_*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+desktop.ini
+Thumbs.db
+.DS_Store
+.env
+# notas de revisão local, não publicadas
+REVIEW_NOTES.md
